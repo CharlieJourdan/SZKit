@@ -1,0 +1,5 @@
+# Lessons (newest first, one line each)
+- 2026-12-04 setup: faster-whisper ne lit pas les fichiers avec la version de PyAV installée, et Whisper coupe les élisions (l 'une) → tools/whisper_words.py décode avec ffmpeg, tools/vo.py recolle les élisions avant de comparer.
+- 2026-12-04 grossesse-dix-mois, Gate A: un texte et une voix livrés passent la Gate A en une version si le dossier montre le découpage de la source et les exceptions du lint en clair.
+- 2026-12-04 grossesse-dix-mois, look targets: une clé Gemini sans facturation refuse toute image (quota 0) → avant le premier lot, vérifier que la facturation est active ; arrêter au premier refus au lieu de lancer la suite du lot.
+- 2026-12-04 grossesse-dix-mois : le rendu final a pris 5,9 s/image (3 h 15) au lieu de 0,8 prévu quand une autre session utilise la carte graphique ; lancer le rendu final seul. Monter le film entier en aperçu avant de bâtir les derniers décors évite de refaire les cadres. Marquer un personnage « clé » dans subjects(t) seulement quand il est dans le cadre, sinon framecheck se noie.

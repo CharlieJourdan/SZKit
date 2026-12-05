@@ -1,0 +1,660 @@
+[
+ {
+  "i": 0,
+  "dt": 0,
+  "sfx": "amb_small_restaurant",
+  "db": -13,
+  "kind": "bed",
+  "event": "petit restaurant japonais : salle calme, vaisselle au loin",
+  "dur": 25.0,
+  "fade": 0.4
+ },
+ {
+  "i": 0,
+  "dt": 0.05,
+  "sfx": "chopsticks_bowl_clink",
+  "db": -5,
+  "kind": "hit",
+  "event": "baguettes contre le bol de riz"
+ },
+ {
+  "i": 3,
+  "dt": 0.05,
+  "sfx": "gasp_male_small",
+  "db": -6,
+  "kind": "hit",
+  "event": "le voyageur ouvre de grands yeux"
+ },
+ {
+  "i": 5,
+  "dt": 0,
+  "sfx": "egg_crack_1",
+  "db": 0,
+  "kind": "hit",
+  "event": "la coquille craque au bord du bol"
+ },
+ {
+  "i": 8,
+  "dt": 0,
+  "sfx": "yolk_plop_wet",
+  "db": 0,
+  "kind": "hit",
+  "event": "le jaune se pose sur le riz"
+ },
+ {
+  "i": 8,
+  "dt": 0,
+  "sfx": "bass_thump_soft_1",
+  "db": -3,
+  "kind": "hit",
+  "event": "basse sous le plop"
+ },
+ {
+  "i": 9,
+  "dt": 0.1,
+  "sfx": "chopsticks_stir_rice",
+  "db": -6,
+  "kind": "bed",
+  "event": "l'employé mélange son riz",
+  "dur": 1.3,
+  "fade": 0.1
+ },
+ {
+  "i": 13,
+  "dt": 0,
+  "sfx": "chime_soft_shimmer",
+  "db": -7,
+  "kind": "hit",
+  "event": "la tour rouge et blanche dans la fenêtre"
+ },
+ {
+  "i": 16,
+  "dt": 0,
+  "sfx": "backpack_drop_thud",
+  "db": -3,
+  "kind": "hit",
+  "event": "le voyageur se cale sur son tabouret"
+ },
+ {
+  "i": 17,
+  "dt": 0.1,
+  "sfx": "stool_creak_wood",
+  "db": -6,
+  "kind": "hit",
+  "event": "le tabouret grince"
+ },
+ {
+  "i": 23,
+  "dt": -0.1,
+  "sfx": "footsteps_indoor_soft_1",
+  "db": -13,
+  "kind": "bed",
+  "event": "le cuisinier arrive avec le plateau",
+  "dur": 1.1,
+  "fade": 0.1
+ },
+ {
+  "i": 26,
+  "dt": 0,
+  "sfx": "tray_set_down_wood",
+  "db": -9,
+  "kind": "hit",
+  "event": "le plateau posé sur le comptoir"
+ },
+ {
+  "i": 28,
+  "dt": 0,
+  "sfx": "ceramic_bowl_set_down_1",
+  "db": -10,
+  "kind": "hit",
+  "event": "le bol de riz posé"
+ },
+ {
+  "i": 33,
+  "dt": 0,
+  "sfx": "small_dish_ting",
+  "db": -9,
+  "kind": "hit",
+  "event": "la coupelle avec l'œuf entier"
+ },
+ {
+  "i": 35,
+  "dt": 0,
+  "sfx": "woodblock_single",
+  "db": -10,
+  "kind": "hit",
+  "event": "il fixe l'œuf : cru"
+ },
+ {
+  "i": 41,
+  "dt": 0,
+  "sfx": "liquid_slosh_small",
+  "db": -11,
+  "kind": "bed",
+  "event": "il secoue l'œuf près de l'oreille",
+  "dur": 0.8,
+  "fade": 0.06
+ },
+ {
+  "i": 45,
+  "dt": 0,
+  "sfx": "hm_male_puzzled",
+  "db": -12,
+  "kind": "hit",
+  "event": "il regarde le cuisinier, perplexe"
+ },
+ {
+  "i": 48,
+  "dt": 0.1,
+  "sfx": "whoosh_head_turn_1",
+  "db": -17,
+  "kind": "whoosh",
+  "event": "tête à gauche, à droite"
+ },
+ {
+  "i": 53,
+  "dt": 0,
+  "sfx": "egg_crack_2",
+  "db": -8,
+  "kind": "hit",
+  "event": "la dame casse son œuf"
+ },
+ {
+  "i": 54,
+  "dt": 0.1,
+  "sfx": "egg_crack_3",
+  "db": -9,
+  "kind": "hit",
+  "event": "l'étudiant casse le sien"
+ },
+ {
+  "i": 57,
+  "dt": 0,
+  "sfx": "chopsticks_whisk_egg_1",
+  "db": -12,
+  "kind": "bed",
+  "event": "les baguettes battent les œufs",
+  "dur": 1.4,
+  "fade": 0.1
+ },
+ {
+  "i": 60,
+  "dt": 0,
+  "sfx": "chime_time_passing",
+  "db": -10,
+  "kind": "hit",
+  "event": "le temps passe : l'après-midi"
+ },
+ {
+  "i": 61,
+  "dt": 0.2,
+  "sfx": "lantern_switch_on",
+  "db": -13,
+  "kind": "hit",
+  "event": "les lanternes s'allument"
+ },
+ {
+  "i": 66,
+  "dt": 0,
+  "sfx": "gas_burner_ignite",
+  "db": -11,
+  "kind": "hit",
+  "event": "le réchaud sous la marmite"
+ },
+ {
+  "i": 66,
+  "dt": 0.2,
+  "sfx": "pot_simmer_bubbling",
+  "db": -15,
+  "kind": "bed",
+  "event": "la marmite bouillonne",
+  "dur": 9.5,
+  "fade": 0.4
+ },
+ {
+  "i": 75,
+  "dt": 0,
+  "sfx": "steam_burst",
+  "db": -13,
+  "kind": "hit",
+  "event": "la vapeur des légumes chauds"
+ },
+ {
+  "i": 83,
+  "dt": 0,
+  "sfx": "pizz_question",
+  "db": -12,
+  "kind": "hit",
+  "event": "il cherche la sauce, la viande en l'air"
+ },
+ {
+  "i": 89,
+  "dt": -0.05,
+  "sfx": "footsteps_indoor_soft_2",
+  "db": -13,
+  "kind": "bed",
+  "event": "le serveur arrive",
+  "dur": 1.0,
+  "fade": 0.1
+ },
+ {
+  "i": 93,
+  "dt": 0,
+  "sfx": "ceramic_bowl_set_down_2",
+  "db": -9,
+  "kind": "hit",
+  "event": "le petit bol d'œuf battu posé"
+ },
+ {
+  "i": 98,
+  "dt": 0,
+  "sfx": "laugh_woman_short",
+  "db": -13,
+  "kind": "hit",
+  "event": "la dame rit"
+ },
+ {
+  "i": 102,
+  "dt": 0,
+  "sfx": "slurp_noodle",
+  "db": -11,
+  "kind": "hit",
+  "event": "l'étudiant aspire sa viande trempée"
+ },
+ {
+  "i": 107,
+  "dt": 0,
+  "sfx": "restaurant_chatter_laugh",
+  "db": -17,
+  "kind": "bed",
+  "event": "les clients mangent et rient",
+  "dur": 2.6,
+  "fade": 0.3
+ },
+ {
+  "i": 112,
+  "dt": 0,
+  "sfx": "gulp_swallow",
+  "db": -11,
+  "kind": "hit",
+  "event": "il baisse les yeux vers son bol, avale sa salive"
+ },
+ {
+  "i": 113,
+  "dt": -0.1,
+  "sfx": "whoosh_transition_1",
+  "db": -12,
+  "kind": "whoosh",
+  "event": "on entre dans l'œuf : restaurant → supermarché"
+ },
+ {
+  "i": 113,
+  "dt": -0.1,
+  "sfx": "amb_supermarket",
+  "db": -20,
+  "kind": "bed",
+  "event": "supermarché : frigos, musique d'ambiance lointaine",
+  "dur": 19.4,
+  "fade": 0.4
+ },
+ {
+  "i": 117,
+  "dt": 0,
+  "sfx": "checkout_beep",
+  "db": -14,
+  "kind": "hit",
+  "event": "bip de caisse au loin"
+ },
+ {
+  "i": 121,
+  "dt": -0.05,
+  "sfx": "fluorescent_lights_on_sequence",
+  "db": -9,
+  "kind": "bed",
+  "event": "les néons s'allument rangée après rangée",
+  "dur": 1.5,
+  "fade": 0.03
+ },
+ {
+  "i": 124,
+  "dt": 0,
+  "sfx": "jaw_drop_boing",
+  "db": -12,
+  "kind": "hit",
+  "event": "mâchoire tombée devant le mur d'œufs"
+ },
+ {
+  "i": 128,
+  "dt": 0,
+  "sfx": "plastic_carton_pick",
+  "db": -10,
+  "kind": "hit",
+  "event": "il prend une boîte"
+ },
+ {
+  "i": 130,
+  "dt": 0.1,
+  "sfx": "eggs_rattle_in_carton",
+  "db": -12,
+  "kind": "bed",
+  "event": "il tourne la boîte, les œufs roulent",
+  "dur": 1.0,
+  "fade": 0.06
+ },
+ {
+  "i": 134,
+  "dt": 0,
+  "sfx": "whoosh_flip_small",
+  "db": -15,
+  "kind": "whoosh",
+  "event": "il retourne la boîte"
+ },
+ {
+  "i": 141,
+  "dt": 0,
+  "sfx": "tick_tiny_soft",
+  "db": -15,
+  "kind": "hit",
+  "event": "l'étiquette de date passe face caméra"
+ },
+ {
+  "i": 146,
+  "dt": 0,
+  "sfx": "cloth_rustle_shrug",
+  "db": -13,
+  "kind": "hit",
+  "event": "haussement d'épaules"
+ },
+ {
+  "i": 150,
+  "dt": 0,
+  "sfx": "sigh_male",
+  "db": -13,
+  "kind": "hit",
+  "event": "il ne comprend plus rien"
+ },
+ {
+  "i": 155,
+  "dt": 0,
+  "sfx": "bubble_inflate_pop_in",
+  "db": -10,
+  "kind": "hit",
+  "event": "la bulle de pensée se gonfle"
+ },
+ {
+  "i": 166,
+  "dt": 0,
+  "sfx": "coin_drop_single",
+  "db": -10,
+  "kind": "hit",
+  "event": "la pièce : signe de pauvreté"
+ },
+ {
+  "i": 172,
+  "dt": 0,
+  "sfx": "buzzer_wrong_short",
+  "db": -10,
+  "kind": "hit",
+  "event": "la croix rouge : salmonelle"
+ },
+ {
+  "i": 172,
+  "dt": 0,
+  "sfx": "bass_thump_soft_3",
+  "db": -12,
+  "kind": "hit",
+  "event": "basse sous la croix"
+ },
+ {
+  "i": 173,
+  "dt": 0,
+  "sfx": "bubble_burst_pop",
+  "db": -9,
+  "kind": "hit",
+  "event": "la bulle éclate"
+ },
+ {
+  "i": 176,
+  "dt": 0,
+  "sfx": "shopping_cart_wheels",
+  "db": -15,
+  "kind": "bed",
+  "event": "un chariot passe",
+  "dur": 2.2,
+  "fade": 0.3
+ },
+ {
+  "i": 181,
+  "dt": 0,
+  "sfx": "carton_into_basket_1",
+  "db": -10,
+  "kind": "hit",
+  "event": "une cliente pose une boîte dans son panier"
+ },
+ {
+  "i": 184,
+  "dt": 0,
+  "sfx": "carton_into_basket_2",
+  "db": -10,
+  "kind": "hit",
+  "event": "l'employé aussi"
+ },
+ {
+  "i": 186,
+  "dt": 0.05,
+  "sfx": "question_ding",
+  "db": -11,
+  "kind": "hit",
+  "event": "le « ? » se dresse au-dessus de sa boîte"
+ },
+ {
+  "i": 193,
+  "dt": 0,
+  "sfx": "riser_whoosh_into_egg",
+  "db": -12,
+  "kind": "whoosh",
+  "event": "on avance dans l'œuf jusqu'au blanc (pic sur le blanc total)"
+ },
+ {
+  "i": 193,
+  "dt": 0,
+  "sfx": "amb_factory_conveyor",
+  "db": -19,
+  "kind": "bed",
+  "event": "centre de tri : tapis, machines, roulements",
+  "dur": 17.3,
+  "fade": 0.4
+ },
+ {
+  "i": 196,
+  "dt": 0,
+  "sfx": "reveal_boom_soft",
+  "db": -9,
+  "kind": "hit",
+  "event": "la ligne entière se révèle"
+ },
+ {
+  "i": 200,
+  "dt": 0,
+  "sfx": "riser_short_twist",
+  "db": -11,
+  "kind": "whoosh",
+  "event": "montée dans le trou de musique, pic sur le début de l'explication"
+ },
+ {
+  "i": 204,
+  "dt": 0,
+  "sfx": "eggs_rolling_conveyor",
+  "db": -14,
+  "kind": "bed",
+  "event": "les œufs roulent en six rangs",
+  "dur": 3.2,
+  "fade": 0.3
+ },
+ {
+  "i": 217,
+  "dt": 0,
+  "sfx": "water_jets_spray",
+  "db": -9,
+  "kind": "bed",
+  "event": "les jets d'eau lavent les œufs",
+  "dur": 0.9,
+  "fade": 0.08
+ },
+ {
+  "i": 218,
+  "dt": 0,
+  "sfx": "uv_hum_mist_hiss",
+  "db": -10,
+  "kind": "bed",
+  "event": "tunnel violet, brume désinfectante",
+  "dur": 0.9,
+  "fade": 0.1
+ },
+ {
+  "i": 220,
+  "dt": 0,
+  "sfx": "light_ding_1",
+  "db": -11,
+  "kind": "hit",
+  "event": "un œuf s'allume sur la table lumineuse"
+ },
+ {
+  "i": 221,
+  "dt": 0,
+  "sfx": "light_ding_2",
+  "db": -11,
+  "kind": "hit",
+  "event": "un autre"
+ },
+ {
+  "i": 223,
+  "dt": 0,
+  "sfx": "light_ding_3",
+  "db": -11,
+  "kind": "hit",
+  "event": "un par un"
+ },
+ {
+  "i": 229,
+  "dt": 0,
+  "sfx": "tiny_hammers_tapping",
+  "db": -10,
+  "kind": "bed",
+  "event": "les petits marteaux tapotent les coquilles",
+  "dur": 2.1,
+  "fade": 0.05
+ },
+ {
+  "i": 233,
+  "dt": 0,
+  "sfx": "eggshell_tap_close",
+  "db": -10,
+  "kind": "hit",
+  "event": "gros plan : tic sur la coquille"
+ },
+ {
+  "i": 237,
+  "dt": 0,
+  "sfx": "eggshell_hairline_crack",
+  "db": -8,
+  "kind": "hit",
+  "event": "la fissure s'allume en rouge"
+ },
+ {
+  "i": 237,
+  "dt": 0.12,
+  "sfx": "alarm_beep_short",
+  "db": -11,
+  "kind": "hit",
+  "event": "lampe rouge"
+ },
+ {
+  "i": 240,
+  "dt": 0,
+  "sfx": "flap_clack_eject",
+  "db": -8,
+  "kind": "hit",
+  "event": "le clapet éjecte l'œuf"
+ },
+ {
+  "i": 241,
+  "dt": 0,
+  "sfx": "carton_close_snap",
+  "db": -9,
+  "kind": "hit",
+  "event": "la boîte fermée glisse sous la tête d'impression"
+ },
+ {
+  "i": 243,
+  "dt": 0,
+  "sfx": "stamp_thunk",
+  "db": -7,
+  "kind": "hit",
+  "event": "la tête d'impression tamponne la date"
+ },
+ {
+  "i": 243,
+  "dt": 0,
+  "sfx": "bass_thump_soft_5",
+  "db": -11,
+  "kind": "hit",
+  "event": "basse sous le tampon"
+ },
+ {
+  "i": 246,
+  "dt": 0,
+  "sfx": "glow_shimmer",
+  "db": -11,
+  "kind": "hit",
+  "event": "l'étiquette s'éclaire"
+ },
+ {
+  "i": 250,
+  "dt": 0,
+  "sfx": "rubber_stamp_thud",
+  "db": -9,
+  "kind": "hit",
+  "event": "le tampon rouge PÉRIMÉ se pose"
+ },
+ {
+  "i": 252,
+  "dt": 0.05,
+  "sfx": "marker_strike_scratch",
+  "db": -13,
+  "kind": "hit",
+  "event": "PÉRIMÉ se fait barrer"
+ },
+ {
+  "i": 255,
+  "dt": 0.0,
+  "sfx": "whoosh_sign_flip",
+  "db": -13,
+  "kind": "whoosh",
+  "event": "la pancarte saute à côté de la boîte et se retourne"
+ },
+ {
+  "i": 255,
+  "dt": 0.4,
+  "sfx": "success_chime",
+  "db": -9,
+  "kind": "hit",
+  "event": "CRU ✓ en vert"
+ },
+ {
+  "i": 264,
+  "dt": 0.1,
+  "sfx": "sparkle_final",
+  "db": -10,
+  "kind": "hit",
+  "event": "l'œuf levé brille : cru"
+ },
+ {
+  "i": 264,
+  "dt": 0.1,
+  "sfx": "bass_boom_final",
+  "db": -9,
+  "kind": "hit",
+  "event": "coup final sous le dernier mot"
+ }
+]

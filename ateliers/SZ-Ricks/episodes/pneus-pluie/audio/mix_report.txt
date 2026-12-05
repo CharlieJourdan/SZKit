@@ -1,0 +1,80 @@
+mix report: pneus-pluie · 66.60 s · 66 cues
+integrated loudness: -14.05 LUFS (target -14 ± 0.5)
+true peak: -2.30 dBTP (≤ -2)
+music under voice: -14.3 LU (target -13 … -15; applied gain -18.6 dB)
+SFX layer in the first 5.5 s: -6.1 LU against the voice (target about -5 … -6)
+cues per second: 0.99 (≈ 1, warn under 0.8)
+voice: -16.1 LUFS, p99 peak -7.7 dBFS
+twist hole 42.00–43.40 s: -18.0 dB (target -18 ± 2)
+alignment: every hit and whoosh is placed by its peak on T(i) + dt (0 ms error by construction); beds start on T(i) + dt
+startle: every hit peak = voice p99 peak + db (db ≤ 0), beds are capped at the voice p99 peak
+
+cue sheet (time · name · kind · dB against the voice · event):
+    0.00  amb_paddock_evening    bed    -12.5  paddock on the eve: evening birds
+    0.34  bass_thump_1           hit       -1  bass under the first stroke
+    0.34  gouge_cut_3            hit        0  first stroke of the gouge in the new tyre
+    0.68  curl_drop              hit       -6  the rubber curl falls on the ground
+    1.79  gouge_cut_1            hit       -1  second stroke
+    2.91  gouge_cut_4            hit       -1  third stroke
+    3.83  brush_swish_1          hit       -3  fourth stroke, short scrape
+    3.88  footsteps_gravel       bed       -6  the boss walks up
+    4.54  gasp_man               hit       -2  the boss sees the holes
+    5.52  body_stumble           hit       -2  he nearly faints
+    6.12  shout_man_angry        hit      -11  the boss shouts
+    6.72  stomp_foot             hit       -7  he stamps his foot
+    8.87  whoosh_fast_1          whoosh   -12  camera rises over to the giant garage
+    9.24  impact_wrench          bed      -12  the giant crew at work: ratchet
+    9.76  engine_idle_vintage    bed      -17  a red car idles in the giant garage
+   10.36  metal_tool_clink       hit       -9  a tool put down by the slick tyre
+   12.15  bell_small             hit      -11  the prize: the winner tyres on every Formula 1
+   12.56  stopwatch_tick         bed      -10  too late: the clock
+   13.64  footsteps_gravel       bed      -11  the steward walks in
+   15.82  brush_swish_2          hit       -6  the steward paints the white seal
+   18.06  whistle_cuckoo         hit       -9  the team mate: he has lost his head
+   18.47  laugh_man_short        hit      -10  the team mate chuckles
+   19.09  gouge_cut_2            hit       -3  one more groove
+   20.20  whoosh_dark            whoosh    -8  dive into the groove, dip to dark
+   20.32  amb_racetrack_crowd    bed      -19  race day: crowd round the track
+   20.42  engine_idle_vintage    bed      -13  the giant car idles on the grid
+   22.55  glint_ting             hit       -9  slick as a bowling ball: glint on the tyre
+   24.25  flag_snap              hit       -5  the flag drops
+   24.82  car_passby_2           hit       -4  the cars launch
+   26.80  car_passby_1           hit       -5  the giant car through the corner, glued
+   26.95  tyre_skid_long         hit       -6  the grooved car slides wide
+   27.32  gravel_spray           hit       -8  dust and gravel on the outside
+   27.86  crowd_ooh              hit       -9  the stand reacts
+   29.16  flipboard_clack        hit       -5  the lap board flips to 50
+   29.86  engine_start_roar      bed      -14  the leader laps the grooved car
+   32.44  crowd_laugh            bed      -11  the last corner stand laughs: the cheese grater
+   33.92  radio_crackle          bed      -13  the radio: sunshine forecast
+   36.52  wind_rising            bed      -17  wind rises, he watches the clouds
+   37.94  thunder_far            hit       -9  far thunder
+   38.14  amb_rain_light         bed      -19  first rain
+   38.28  rain_drops_plip        bed      -11  first drops
+   39.98  engine_start_roar      bed      -15  the leader passes the pits, nothing changes
+   40.64  whoosh_fast_3          whoosh   -10  the boss throws his hat
+   40.88  hat_slap               hit       -6  the hat hits the ground
+   43.48  riser_short            whoosh    -9  the sky opens
+   43.52  amb_rain_heavy         bed      -14  cloudburst on the track
+   43.54  bass_boom              hit       -4  bass under the thunder
+   43.58  thunder_crack          hit       -2  lightning and thunder
+   43.60  engine_start_roar      bed      -18  the leader engine in the rain
+   44.10  water_spray_hiss       bed      -21  tyres on standing water
+   44.56  water_splash_big       hit       -6  the car hits the water
+   48.91  glass_squeak           hit       -8  a wet glass sliding on a table
+   50.16  steering_creak         hit       -9  the steering goes light
+   51.80  engine_rev_scream      bed      -11  the engine screams
+   53.00  wheelspin_wet          bed      -11  wheels spin on the water
+   54.62  whoosh_fast_2          whoosh   -11  back to the grooved car
+   56.07  water_rush             hit       -6  the grater slices the water
+   56.58  water_spray_hiss       bed      -12  every groove spits the water sideways
+   59.18  car_passby_3           hit       -7  the leader arrives flat out
+   60.52  cloth_rustle           hit      -11  he turns the wheel
+   62.74  tyre_squeal_short      hit       -8  the car goes straight on
+   63.76  crowd_gasp             hit       -7  the stand gasps
+   64.44  bass_thump_2           hit       -3  bass under the crash
+   64.44  hay_crash              hit       -2  into the straw bales
+   64.49  wood_crash_debris      hit       -5  the fence breaks
+   65.12  car_passby_4           hit       -8  the grooved car drives past
+
+RESULT: PASS

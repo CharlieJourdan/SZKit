@@ -1,0 +1,5 @@
+{ "track": "audio/music/mysterious_figures.mp3", "source": "epidemic:dffafa40-c421-48dd-ace7-8a3f4f3c2848", "hook_end": 5.0,
+  "sections": [ { "film_t": 0, "track_t": 17.18 }, { "film_t": 34.56, "track_t": 108.0 } ], "xfade": 0.25,
+  "lu_under_voice": -12, "hook_boost": [0, 3.3, 2], "duck": 3,
+  "holes": [ { "t0": 33.2, "t1": 34.6, "db": -18 } ], "dips": [ { "t0": 54.6, "t1": 56.4, "db": -6 } ] }
+

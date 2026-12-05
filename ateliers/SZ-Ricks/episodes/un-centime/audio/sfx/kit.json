@@ -1,0 +1,614 @@
+[
+ {
+  "name": "alarm_beep",
+  "source": "epidemic:48950be1-14c9-4b6d-a89c-b453dd332d35",
+  "title": "Alarms, Clock, Digital, Beeping 02",
+  "event": "",
+  "start": 2.488,
+  "len": 0.435,
+  "kind": "hit"
+ },
+ {
+  "name": "amb_kitchen_day",
+  "source": "epidemic:9e33ba67-b460-464d-9fc6-23c4fc15c85a",
+  "title": "Machines, Appliance, Fridge, Fan Hum, Light",
+  "event": "",
+  "start": 0.025,
+  "len": 13.455,
+  "kind": "bed"
+ },
+ {
+  "name": "amb_kitchen_evening",
+  "source": "epidemic:e9442fab-b2d1-4b3d-acc6-64eb9b0e2f92",
+  "title": "Ambience, Room Tone, Living Room A, Open Balcony Door, After Rain",
+  "event": "",
+  "start": 0,
+  "len": 24.602,
+  "kind": "bed"
+ },
+ {
+  "name": "amb_livingroom",
+  "source": "epidemic:1576461f-1568-465b-9c15-847e2934b105",
+  "title": "Clocks, Tick, Tick Tock, Loop",
+  "event": "",
+  "start": 0,
+  "len": 15.758,
+  "kind": "bed"
+ },
+ {
+  "name": "amb_office",
+  "source": "epidemic:cf04317b-ff76-466a-accd-f6dbac145969",
+  "title": "Ambience, Office, Office, Printer Room, Distant People (AmbiX)",
+  "event": "",
+  "start": 0,
+  "len": 25.257,
+  "kind": "bed"
+ },
+ {
+  "name": "bass_thump_1",
+  "source": "epidemic:6d82b75c-2d2f-40b3-9e1b-4d822c1173d5",
+  "title": "Designed, Boom, Low Hit",
+  "event": "",
+  "start": 0,
+  "len": 1.929,
+  "kind": "hit"
+ },
+ {
+  "name": "bass_thump_2",
+  "source": "epidemic:e618c885-981a-4516-ba89-c3a61f29e9b1",
+  "title": "Designed, Boom, Bass, Boom, Low, Distant 02",
+  "event": "",
+  "start": 0,
+  "len": 1.991,
+  "kind": "hit"
+ },
+ {
+  "name": "blender",
+  "source": "epidemic:8d5e8e35-abf8-415b-b482-6a90728df47f",
+  "title": "Machines, Appliance, Blender, On, Off, Contents Inside",
+  "event": "",
+  "start": 0.012,
+  "len": 6.917,
+  "kind": "bed"
+ },
+ {
+  "name": "cash_register",
+  "source": "epidemic:6caad476-d3e4-44ad-afa1-1e9187c46bd0",
+  "title": "Cash Register, Kaching, Money",
+  "event": "",
+  "start": 0,
+  "len": 1.441,
+  "kind": "hit"
+ },
+ {
+  "name": "clock_fast",
+  "source": "epidemic:c01d3778-e34f-4f0a-8a33-55d6c576b644",
+  "title": "Clocks, Tick, Designed, Ticking Clock, Speed, Fast, Loop",
+  "event": "",
+  "start": 0,
+  "len": 2.176,
+  "kind": "bed"
+ },
+ {
+  "name": "cloth_rustle",
+  "source": "epidemic:1273d5e6-0a6e-429f-919c-a78bf7882ccd",
+  "title": "Cloth, Movement, Clothing, Hoodie, Fast",
+  "event": "",
+  "start": 1.891,
+  "len": 0.467,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_catch_1",
+  "source": "epidemic:eb62bc14-9e29-45ce-b9e3-f519cb7ae130",
+  "title": "Sports, Court, Tennis Ball, Catch In Hand",
+  "event": "",
+  "start": 0.024,
+  "len": 0.181,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_catch_2",
+  "source": "epidemic:9739b657-3d7e-4457-a282-70d3c2a18a74",
+  "title": "Sports, Field, Australian Football, AFL, Catch Ball With Hands 03",
+  "event": "",
+  "start": 0.028,
+  "len": 0.18,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_flick_1",
+  "source": "epidemic:32688dac-d3ab-41f6-b8d7-c41ed948957a",
+  "title": "Objects, Coin, Designed Ping",
+  "event": "",
+  "start": 0,
+  "len": 0.489,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_flick_2",
+  "source": "epidemic:a08a327d-f581-4b30-8edf-2383c8046c8f",
+  "title": "Objects, Coin, Coins, Ting, Digital, Cluster, Money",
+  "event": "",
+  "start": 0,
+  "len": 0.852,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_flick_3",
+  "source": "epidemic:c1da0512-9298-44d5-b421-467ce96a9e99",
+  "title": "Objects, Coin, Coin, Flip, Bright",
+  "event": "",
+  "start": 0.109,
+  "len": 0.232,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_land_glass",
+  "source": "epidemic:11214eb1-567c-4cff-953d-8408c4c26832",
+  "title": "Objects, Coin, Money, Pound, Coin, Down On Table",
+  "event": "",
+  "start": 0.002,
+  "len": 0.474,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_toss_1",
+  "source": "epidemic:3431cf1b-2055-4f23-979a-ad8b9e19bf79",
+  "title": "Objects, Coin, Coins, Flip, Toss, Spin, Money",
+  "event": "",
+  "start": 3.982,
+  "len": 0.339,
+  "kind": "hit"
+ },
+ {
+  "name": "coin_toss_2",
+  "source": "epidemic:bf6c5e41-8df7-49da-93f4-b78209e4754e",
+  "title": "Objects, Coin, Spin, Metal Plate, Flip Away",
+  "event": "",
+  "start": 2.683,
+  "len": 0.579,
+  "kind": "hit"
+ },
+ {
+  "name": "dog_whine",
+  "source": "epidemic:d82b66fb-5930-45f7-86bf-0afb2cde84bb",
+  "title": "Animals, Dog, Labrador, Yelp, Whine, Internal",
+  "event": "",
+  "start": 0.046,
+  "len": 0.292,
+  "kind": "hit"
+ },
+ {
+  "name": "flip_clock",
+  "source": "epidemic:62eedce7-acf3-49cf-bd50-e83aa673174b",
+  "title": "Clocks, Mechanics, Old Wooden Clock, Wall Hanging, Inside Mechanism, Clicks, Ticks 13",
+  "event": "",
+  "start": 1.078,
+  "len": 0.128,
+  "kind": "hit"
+ },
+ {
+  "name": "gasp_man",
+  "source": "epidemic:7e174dd0-0fe0-4a08-b13a-1d151aa19c13",
+  "title": "Voices, Reaction, Male, Gasp, Shock 01",
+  "event": "",
+  "start": 0.055,
+  "len": 0.351,
+  "kind": "hit"
+ },
+ {
+  "name": "gasp_woman",
+  "source": "epidemic:91eafea5-4043-45ea-a631-57b5c24bd13a",
+  "title": "Voices, Reaction, Female, Gasp 01",
+  "event": "",
+  "start": 0.165,
+  "len": 0.609,
+  "kind": "hit"
+ },
+ {
+  "name": "grunt_man",
+  "source": "epidemic:006b764a-5072-444c-abe0-05c40d972fd5",
+  "title": "Voices, Male, Middle Aged, Stretch And Yawn",
+  "event": "",
+  "start": 0.341,
+  "len": 1.99,
+  "kind": "hit"
+ },
+ {
+  "name": "gulp",
+  "source": "epidemic:f5d05616-ede7-4004-ac46-9a57c9b21396",
+  "title": "Cartoon, Vocal, Cartoon Character, Gulp, Swallow",
+  "event": "",
+  "start": 0,
+  "len": 0.233,
+  "kind": "hit"
+ },
+ {
+  "name": "hanger_wood",
+  "source": "epidemic:828e17ed-703d-43c9-9566-6d63269756d9",
+  "title": "Objects, Household, Clothes Hanger, Wooden, Drop On Carpeted Floor",
+  "event": "",
+  "start": 0.045,
+  "len": 0.192,
+  "kind": "hit"
+ },
+ {
+  "name": "hm_woman",
+  "source": "epidemic:f0e4f958-3dfb-49a5-8b27-7937b9002123",
+  "title": "Voices, Laugh, Female, Laugh",
+  "event": "",
+  "start": 0.304,
+  "len": 0.177,
+  "kind": "hit"
+ },
+ {
+  "name": "hmm_man",
+  "source": "epidemic:438164d1-c760-4ead-a190-640f86050b8e",
+  "title": "Voices, Reaction, Male 03, Hmm, Thinking, Unsure, Varied Emotion 01",
+  "event": "",
+  "start": 1.208,
+  "len": 0.859,
+  "kind": "hit"
+ },
+ {
+  "name": "huff_woman",
+  "source": "epidemic:acb8f5d6-d30d-479a-9357-1d88b7a27cf5",
+  "title": "Human, Breath, Female 01, Sigh, Exhale, Bored, Dissapointed, Relieved 02",
+  "event": "",
+  "start": 0.014,
+  "len": 0.69,
+  "kind": "hit"
+ },
+ {
+  "name": "idea_ding",
+  "source": "epidemic:780cad80-4987-4710-910d-5d068747b0af",
+  "title": "Musical, Percussion Tuned, Mallet Percussion, Glockenspiel, Single Tone ( A)",
+  "event": "",
+  "start": 0,
+  "len": 1.082,
+  "kind": "hit"
+ },
+ {
+  "name": "keyboard_office",
+  "source": "epidemic:5dd650b3-0f30-4872-9b85-ca51efc7bd4d",
+  "title": "Computers, Keyboard & Mouse, Typing On Keyboard",
+  "event": "",
+  "start": 0.936,
+  "len": 16.045,
+  "kind": "bed"
+ },
+ {
+  "name": "laugh_group",
+  "source": "epidemic:eb654fb3-b1ae-46c5-be74-6aa6437d5568",
+  "title": "Crowds, Laughter, Small Group, Adult, Interior",
+  "event": "",
+  "start": 0.089,
+  "len": 3.879,
+  "kind": "bed"
+ },
+ {
+  "name": "laugh_woman",
+  "source": "epidemic:5949b230-d031-4112-9cf1-cf92adabb6eb",
+  "title": "Voices, Laugh, Female 03, Laugh, Short Giggle, Funny, Happy",
+  "event": "",
+  "start": 0,
+  "len": 4.699,
+  "kind": "bed"
+ },
+ {
+  "name": "light_switch_1",
+  "source": "epidemic:2b2e2214-2f82-4614-a840-75eb7bff59b7",
+  "title": "Mechanical, Switch, Light Switch, On, Off",
+  "event": "",
+  "start": 1.038,
+  "len": 0.174,
+  "kind": "hit"
+ },
+ {
+  "name": "light_switch_2",
+  "source": "epidemic:ccc6c7f4-bf41-451a-a49e-7ac716284623",
+  "title": "Mechanical, Switch, Light Switch, Turn On, Off, Apartment 02",
+  "event": "",
+  "start": 1.279,
+  "len": 0.202,
+  "kind": "hit"
+ },
+ {
+  "name": "notif_ding_1",
+  "source": "epidemic:a6dae59d-6111-42cb-887d-9bad152480e1",
+  "title": "User Interface, Alert, Notification, Message, Text",
+  "event": "",
+  "start": 0,
+  "len": 0.499,
+  "kind": "hit"
+ },
+ {
+  "name": "notif_ding_2",
+  "source": "epidemic:96e6bbfb-71dc-42ff-b506-1ff2ab96da2d",
+  "title": "User Interface, Alert, Notification, Message, Text 02",
+  "event": "",
+  "start": 0.013,
+  "len": 0.26,
+  "kind": "hit"
+ },
+ {
+  "name": "notif_ding_3",
+  "source": "epidemic:745414bd-65dd-4e2f-9a9f-32d66fb86c5b",
+  "title": "User Interface, Alert, Notification, Message, Text 01",
+  "event": "",
+  "start": 0,
+  "len": 0.128,
+  "kind": "hit"
+ },
+ {
+  "name": "paper_flutter_1",
+  "source": "epidemic:d5fa8ed8-58dc-49fa-ae69-dcab9d0b8333",
+  "title": "Paper, Flutter, Laminated, Large Sheet, Drop 02",
+  "event": "",
+  "start": 0.059,
+  "len": 0.591,
+  "kind": "hit"
+ },
+ {
+  "name": "paper_flutter_2",
+  "source": "epidemic:71e0d2bd-e82a-4a72-961d-5058e8d12f1f",
+  "title": "Paper, Flutter, Paper Sheets, Many, Wobble",
+  "event": "",
+  "start": 0.624,
+  "len": 1.915,
+  "kind": "hit"
+ },
+ {
+  "name": "paper_tear",
+  "source": "epidemic:5c48bd2e-b2d6-4935-81f9-4c5f8682af9f",
+  "title": "Notepad, Small, Binded Page, Tear Out 05",
+  "event": "",
+  "start": 0.324,
+  "len": 0.461,
+  "kind": "hit"
+ },
+ {
+  "name": "phone_buzz",
+  "source": "epidemic:29ee2675-96c4-4139-a679-f11fb9a3a9d0",
+  "title": "Communications, Cellphone, Mobile Phone, Vibrate, Held In Hand 01",
+  "event": "",
+  "start": 0.002,
+  "len": 0.626,
+  "kind": "hit"
+ },
+ {
+  "name": "phone_pickup",
+  "source": "epidemic:0af19821-5525-4447-9292-ce12d0d4d39b",
+  "title": "Objects, Misc, Electronics, Tablet, Plastic, Slide And Pick Up From Table",
+  "event": "",
+  "start": 0.031,
+  "len": 0.331,
+  "kind": "hit"
+ },
+ {
+  "name": "phone_ring",
+  "source": "epidemic:09f95375-b247-4c4c-9f45-90c875628846",
+  "title": "Communications, Cellphone, Ringtone, Loop 03",
+  "event": "",
+  "start": 0.719,
+  "len": 2.441,
+  "kind": "bed"
+ },
+ {
+  "name": "phone_typing_1",
+  "source": "epidemic:3296055e-26b0-4a67-8815-d1186b52eda0",
+  "title": "Communications, Cellphone, Smartphone, Tablet, iPad, Typing, Touch Screen, Tap",
+  "event": "",
+  "start": 0,
+  "len": 12.483,
+  "kind": "bed"
+ },
+ {
+  "name": "phone_typing_2",
+  "source": "epidemic:3a010c6a-a9c8-45af-a8e6-6491d59e808d",
+  "title": "Communications, Cellphone, Smartphone, Tablet, iPad, Typing, Touch Screen, Tap, Close Perspective",
+  "event": "",
+  "start": 0,
+  "len": 5.066,
+  "kind": "bed"
+ },
+ {
+  "name": "send_swoosh_1",
+  "source": "epidemic:c52cf22f-9ad0-4e26-b841-f5951a4f7526",
+  "title": "Swooshes, Whoosh, Designed, Swoosh, Light",
+  "event": "",
+  "start": 0.337,
+  "len": 0.928,
+  "kind": "hit"
+ },
+ {
+  "name": "send_swoosh_2",
+  "source": "epidemic:93505bfe-e95d-4b5f-96aa-508d405b7013",
+  "title": "Swooshes, Swish, Short, Bright, Fast, Flyby",
+  "event": "",
+  "start": 0.257,
+  "len": 0.633,
+  "kind": "hit"
+ },
+ {
+  "name": "shiver_man",
+  "source": "epidemic:3f7dec92-43d9-4f74-8fc0-21b09e439580",
+  "title": "Toys, Mechanical, Plastic Chatter Teeth, Rapid, Rattling 02",
+  "event": "",
+  "start": 0.718,
+  "len": 1.7,
+  "kind": "hit"
+ },
+ {
+  "name": "stamp_thud",
+  "source": "epidemic:d530c5b9-3047-42fe-a06a-7c479d637b60",
+  "title": "Office Supplies, Rubber Stamp, Document 01",
+  "event": "",
+  "start": 0,
+  "len": 0.202,
+  "kind": "hit"
+ },
+ {
+  "name": "tv_dull",
+  "source": "epidemic:14f1dd7e-7ce6-4a23-88ec-b5482f7311ea",
+  "title": "Crowds, Laughter, Crowd Laughs, Small Medium Group 03",
+  "event": "",
+  "start": 0.115,
+  "len": 5.885,
+  "kind": "bed"
+ },
+ {
+  "name": "ui_pop_1",
+  "source": "epidemic:9da883ac-6b03-4df0-b8e6-cd85c7c926a5",
+  "title": "User Interface, Click, Pops, Glass, UI, Pops",
+  "event": "",
+  "start": 0.571,
+  "len": 0.092,
+  "kind": "hit"
+ },
+ {
+  "name": "ui_pop_2",
+  "source": "epidemic:7cce069c-4a3a-4746-b5c8-94a653fab587",
+  "title": "User Interface, Click, UI Buttons, Bubbly, Select",
+  "event": "",
+  "start": 0,
+  "len": 0.175,
+  "kind": "hit"
+ },
+ {
+  "name": "ui_pop_3",
+  "source": "epidemic:19edc18a-387f-4987-9110-75d1abecc3fa",
+  "title": "User Interface, Click, UI Buttons, Bubbly, Option",
+  "event": "",
+  "start": 0,
+  "len": 0.172,
+  "kind": "hit"
+ },
+ {
+  "name": "ui_pop_4",
+  "source": "epidemic:998fe887-42ea-4d38-9fd2-f430d8475bb1",
+  "title": "User Interface, Click, UI Buttons, Confirm, Menu",
+  "event": "",
+  "start": 0,
+  "len": 0.425,
+  "kind": "hit"
+ },
+ {
+  "name": "ui_unblock",
+  "source": "epidemic:49276c68-40b0-4b9d-bc8b-4584daa7395a",
+  "title": "User Interface, Click, UI Buttons, Confirm, Option",
+  "event": "",
+  "start": 0,
+  "len": 0.515,
+  "kind": "hit"
+ },
+ {
+  "name": "washing_machine",
+  "source": "epidemic:df8fdd1b-14e4-4f93-90dc-c2e33772e59d",
+  "title": "Machines, Appliance, Washing Machine, Drum, Spin By Hand",
+  "event": "",
+  "start": 0.113,
+  "len": 3.052,
+  "kind": "bed"
+ },
+ {
+  "name": "whoosh_1",
+  "source": "epidemic:e62847da-57d8-4abf-a96c-552aa7db1969",
+  "title": "Whoosh, Soft, Short 02",
+  "event": "",
+  "start": 0.183,
+  "len": 0.195,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_2",
+  "source": "epidemic:a48476fb-c4f6-457d-bdc8-b07c8178707d",
+  "title": "Whoosh, Soft, Short 03",
+  "event": "",
+  "start": 0.258,
+  "len": 0.206,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_3",
+  "source": "epidemic:79611651-6fd3-464c-83b7-086b5ffe2674",
+  "title": "Cloth, Flap, Whoosh, Soft, Short, Multiple",
+  "event": "",
+  "start": 0.108,
+  "len": 0.214,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_4",
+  "source": "epidemic:073cf199-3d1b-4a67-9128-a5abd13870ff",
+  "title": "Designed, Whoosh, Soft Airy",
+  "event": "",
+  "start": 0.145,
+  "len": 0.627,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_5",
+  "source": "epidemic:e435dfaf-5d20-4eb9-91b4-5c3a6bb11025",
+  "title": "Whoosh, Soft, Long 01",
+  "event": "",
+  "start": 0.092,
+  "len": 0.751,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_6",
+  "source": "epidemic:6cc8bdbd-103a-48fd-859f-d04e033a45f1",
+  "title": "Whoosh, Soft, Long 02",
+  "event": "",
+  "start": 0.145,
+  "len": 0.576,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_7",
+  "source": "epidemic:f48a88f1-d92f-4875-b751-50eb4cb3d5b7",
+  "title": "Swooshes, Swish, Stick, Bendy, Whoosh, Air, Fast 03",
+  "event": "",
+  "start": 0.068,
+  "len": 0.287,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_8",
+  "source": "epidemic:f50b2cde-d934-4069-ab4d-d607ad8f1198",
+  "title": "Swooshes, Swish, Stick, Bendy, Whoosh, Air, Fast 04",
+  "event": "",
+  "start": 0.03,
+  "len": 0.339,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_coin_1",
+  "source": "epidemic:0777d9b6-0728-4c50-ba5f-a2eb8028a9ae",
+  "title": "Swooshes, Swish, Stick, Fast Swipe Through Air 01",
+  "event": "",
+  "start": 0.024,
+  "len": 0.148,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_coin_2",
+  "source": "epidemic:b7c25d77-694e-4b55-b99b-539c940a9b33",
+  "title": "Swooshes, Swish, Stick, Bendy, Whoosh, Air, Fast 01",
+  "event": "",
+  "start": 0.03,
+  "len": 0.214,
+  "kind": "hit"
+ },
+ {
+  "name": "wood_knock",
+  "source": "epidemic:42ace3cc-24e4-4b99-be50-580e0cfb47d1",
+  "title": "Doors, Knock, Knocking on Wood",
+  "event": "",
+  "start": 0.048,
+  "len": 0.184,
+  "kind": "hit"
+ }
+]

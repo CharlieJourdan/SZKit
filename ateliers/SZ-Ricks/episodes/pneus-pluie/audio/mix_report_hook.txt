@@ -1,0 +1,31 @@
+mix report: pneus-pluie (hook) · 13.60 s · 18 cues
+integrated loudness: -14.03 LUFS (target -14 ± 0.5)
+true peak: -2.30 dBTP (≤ -2)
+music under voice: -15.4 LU (target -13 … -15; applied gain -18.6 dB)
+SFX layer in the first 5.5 s: -6.1 LU against the voice (target about -5 … -6)
+cues per second: 1.32 (≈ 1, warn under 0.8)
+voice: -16.1 LUFS, p99 peak -7.7 dBFS
+alignment: every hit and whoosh is placed by its peak on T(i) + dt (0 ms error by construction); beds start on T(i) + dt
+startle: every hit peak = voice p99 peak + db (db ≤ 0), beds are capped at the voice p99 peak
+
+cue sheet (time · name · kind · dB against the voice · event):
+    0.00  amb_paddock_evening    bed    -12.5  paddock on the eve: evening birds
+    0.34  bass_thump_1           hit       -1  bass under the first stroke
+    0.34  gouge_cut_3            hit        0  first stroke of the gouge in the new tyre
+    0.68  curl_drop              hit       -6  the rubber curl falls on the ground
+    1.79  gouge_cut_1            hit       -1  second stroke
+    2.91  gouge_cut_4            hit       -1  third stroke
+    3.83  brush_swish_1          hit       -3  fourth stroke, short scrape
+    3.88  footsteps_gravel       bed       -6  the boss walks up
+    4.54  gasp_man               hit       -2  the boss sees the holes
+    5.52  body_stumble           hit       -2  he nearly faints
+    6.12  shout_man_angry        hit      -11  the boss shouts
+    6.72  stomp_foot             hit       -7  he stamps his foot
+    8.87  whoosh_fast_1          whoosh   -12  camera rises over to the giant garage
+    9.24  impact_wrench          bed      -12  the giant crew at work: ratchet
+    9.76  engine_idle_vintage    bed      -17  a red car idles in the giant garage
+   10.36  metal_tool_clink       hit       -9  a tool put down by the slick tyre
+   12.15  bell_small             hit      -11  the prize: the winner tyres on every Formula 1
+   12.56  stopwatch_tick         bed      -10  too late: the clock
+
+RESULT: PASS

@@ -1,0 +1,94 @@
+file: C:\Users\Spwonkey\Desktop\Pypelyne\SZ-Ricks\episodes\herisson-tcheque\audio/mix.wav   duration 66.37 s
+integrated loudness: -14.00 LUFS (target -14 ±0.5)   true peak: -2.30 dBTP (max -2)
+voice -16.7 LUFS · music -31.0 LUFS → music 14.3 LU under the voice (target 13–15, measured with duck and hole)
+first 5.5 s: voice -16.5 · sfx -21.5 → sfx 5.0 LU under the voice (target about 5–6)
+whole film: sfx -22.3 LUFS → 5.5 LU under the voice
+cues: 83 in 66.4 s = 1.25 per second · in the first 5.5 s: 12
+cue peaks above the voice peaks (p99 -4.1 dBFS): none
+music: start 0.50 s in the track · hole 41.71–43.11 s at -18 dB · final hit of the track on 66.16 s (end of the last word)
+stretches over 3 s without a hit or whoosh: 25.2–31.1, 49.2–52.5, 53.6–57.2
+
+CUE SHEET (time · kind · file · dB · word · event)
+  0.00  bed    amb_summer      -23  Il           summer meadow: birds, insects, light wind
+  0.12  whoosh whoosh_a         -3  Il           camera pushes in on the star
+  0.42  hit    drop_a           -1  posé         the steel star drops on the road
+  0.43  hit    clang_a          -9  posé         steel rings
+  0.78  hit    drop_b           -5  étoile       small bounce: it is not fixed
+  1.42  bed    steps_a         -16  acier,       the commander steps back
+  2.56  hit    pop_a            -8  piano,       ghost piano pops in
+  2.62  hit    piano            -2  piano,       piano chord on the word
+  3.12  whoosh whoosh_b         -3  devant       camera swings over the star to the tanks
+  3.32  bed    tank_far        -14  chars        tank engines idling across the border
+  4.52  whoosh swish_a          -5  refusé       his hand refuses the hammer
+  5.05  hit    drop_c           -4  fixer        the star rocks under his hand
+  5.54  hit    drop_d           -7  sol.         it settles again
+  6.18  whoosh whoosh_c         -6  il           camera slides to the barrier
+  6.81  hit    gate_a           -8  frontière    border barrier creaks
+  7.64  bed    steps_b         -21  un           soldier walks to the block
+  9.04  hit    concrete_a       -4  bloc         he knocks on the concrete block
+  9.45  hit    concrete_b       -6  béton        second knock
+  9.80  hit    concrete_c       -3  enfoncé      block sunk in the earth: deep thud
+ 10.66  hit    pop_b            -9  Parce        the giant balance appears
+ 11.08  whoosh swish_b         -10  char         the beam swings
+ 11.78  hit    slam_a           -1  100          the tank's pan slams down
+ 12.40  bed    tank_idle_a     -17  En           the officer's tank idles
+ 13.72  bed    laugh            -6  manque       the officer laughs
+ 14.20  hit    boing            -7  tomber       he nearly slips off the turret
+ 14.86  bed    crew_laugh_a     -9  tellement    his crew laughs
+ 17.18  hit    crow_a          -11  hérisson ? » a crow answers the joke
+ 18.76  hit    hammer_a         -2  jamais.      hammer blow 1
+ 18.86  hit    pop_c            -8  jamais.      a new hedgehog appears
+ 19.94  hit    hammer_b         -2  encore       hammer blow 2
+ 20.04  hit    pop_d            -8  encore       another hedgehog
+ 20.93  bed    pops_run         -7  jusqu'à      the line of hedgehogs unrolls
+ 20.96  hit    hammer_c         -2  encore,      hammer blow 3
+ 21.71  hit    drop_e           -5  200          200 000: the line lands
+ 22.05  hit    clang_b          -6  000          steel rings along the border
+ 23.60  bed    amb_autumn      -22  Puis,        autumn morning: wind in dry leaves
+ 24.18  hit    crow_b          -10  d'automne,   crow over the autumn fields
+ 24.54  bed    steps_d         -14  la           the Czech soldiers walk away
+ 25.24  hit    gate_b           -6  cédée        the barrier lifts
+ 26.64  bed    tank_drive_a    -13  Et           the tank rolls in: engine and tracks
+ 27.16  bed    steps_c         -16  débarque     the crew marches beside it
+ 29.50  bed    tank_idle_b     -17  tchèques.    tank idles facing the hedgehog
+ 30.46  bed    mg               -2  vide         machine-gun burst
+ 31.08  hit    rico_a           -4  mitrailleuse first bullets spark off the steel
+ 32.62  hit    rico_b           -3  balles       ricochet
+ 32.90  hit    rico_c           -3  ricochent    ricochet on the word
+ 33.17  hit    rico_d           -5  dessus       ricochet
+ 33.42  hit    gasp_a          -11  dessus       the crew is surprised
+ 33.65  hit    rico_e           -4  tintant.     last one, ringing
+ 33.80  hit    pipe_a           -7  tintant.     a bullet tinkles on the ground
+ 35.28  whoosh rev              -2  rugir        he revs the engine
+ 36.02  bed    tank_drive_b    -12  fonce        the tank charges
+ 36.75  hit    boom             -9  dedans,      low weight of the hit
+ 36.75  hit    crash_big        -2  dedans,      the tank rams the hedgehog
+ 37.98  hit    drop_f           -3  bascule      the hedgehog tips over and lands
+ 38.14  bed    tank_idle_c     -17  et           tank idles
+ 38.47  hit    cheer            -6  crie         he shouts victory
+ 39.22  bed    crew_laugh_b    -10  il           the crew cheers and laughs
+ 40.94  hit    drop_g           -6  retombe      it has landed on three other legs
+ 42.06  hit    clang_c          -4  patte.       one spike points up
+ 42.65  whoosh riser            -5  plancher     riser into the twist
+ 43.50  bed    tank_drive_c     -8  plancher     foot to the floor: engine and tracks
+ 44.54  bed    scrape_a         -8  roule        the hedgehog rolls and scrapes under the hull
+ 45.57  hit    crash_a          -1  ventre.      it jams under the belly
+ 45.88  bed    tank_idle_d     -22  T'as         engine far and low during the explanation
+ 46.00  bed    steps_e         -13  déjà         a crew man walks in the dark
+ 46.92  hit    pipe_b           -3  osselet      his foot lands on the jack
+ 47.02  hit    ouch             -4  osselet      ouch
+ 47.56  hit    pipe_c           -6  le           the jack flies and lands
+ 49.19  hit    tick             -5  tombe,       it rolls over: a spike is still up
+ 49.19  whoosh swish_c          -9  pointe       the spike glints
+ 52.48  whoosh grow             -4  géant,       the jack grows into a hedgehog
+ 52.74  hit    drop_h           -3  géant,       steel hedgehog lands, man-sized
+ 53.58  hit    gasp_b          -10  homme.       the crew man gasps
+ 53.82  bed    tank_drive_d     -9  Plus         the tank pushes, tracks churn mud
+ 54.78  bed    groan            -8  plus         the hull groans as the nose climbs
+ 57.22  hit    crash_b           0  retrouve     the tank drops onto the hedgehog, perched
+ 57.22  hit    slam_b           -8  retrouve     hull slams
+ 58.10  hit    gate_c           -6  dessus,      it rocks and creaks
+ 58.32  bed    tank_drive_e    -14  les          tracks spinning in the air
+ 60.87  hit    yell_a           -5  hurle        the officer yells
+ 61.94  bed    steps_road_f    -14  qui          the commander walks off with his suitcase
+ 63.22  hit    yell_b           -7  « Enlevez-moi get this thing off my tank

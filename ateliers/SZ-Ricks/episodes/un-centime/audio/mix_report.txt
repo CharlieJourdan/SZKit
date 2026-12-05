@@ -1,0 +1,94 @@
+mix report: un-centime · 63.95 s · 80 cues
+integrated loudness: -14.06 LUFS (target -14 ± 0.5)
+true peak: -2.30 dBTP (≤ -2)
+music under voice: -14.1 LU (target -13 … -15; applied gain -15.8 dB)
+SFX layer in the first 5.5 s: -6.9 LU against the voice (target about -5 … -6)
+cues per second: 1.25 (≈ 1, warn under 0.8)
+voice: -16.6 LUFS, p99 peak -8.4 dBFS
+twist hole 33.20–34.60 s: -18.0 dB (target -18 ± 2)
+alignment: every hit and whoosh is placed by its peak on T(i) + dt (0 ms error by construction); beds start on T(i) + dt
+startle: every hit peak = voice p99 peak + db (db ≤ 0), beds are capped at the voice p99 peak
+
+cue sheet (time · name · kind · dB against the voice · event):
+    0.00  amb_kitchen_day        bed      -24  his kitchen, morning
+    0.20  coin_toss_1            hit       -8  he tosses the cent in his hand
+    1.08  bass_thump_1           hit       -8  bass under the flick
+    1.08  coin_flick_1           hit       -4  thumb flicks the cent
+    1.39  whoosh_coin_1          whoosh   -12  the cent flies to the window
+    2.36  paper_flutter_1        bed      -14  calendar leaves fly
+    3.23  whoosh_1               whoosh   -10  through the window to her flat
+    3.28  amb_livingroom         bed      -22  her living room
+    4.14  coin_land_glass        hit       -5  the cent lands on her phone
+    4.29  notif_ding_1           hit       -7  bank notification
+    4.64  gasp_woman             hit      -10  she is startled
+    6.59  ui_pop_1               hit       -7  blocked: Messages
+    6.97  ui_pop_2               hit       -7  blocked: Snaps
+    7.75  ui_pop_3               hit       -7  blocked: Photos
+    8.79  ui_pop_4               hit       -7  blocked: Musique
+    9.12  amb_kitchen_day        bed      -24  his kitchen
+    9.12  whoosh_2               whoosh   -10  back to his kitchen
+    9.24  huff_woman             hit       -9  she crosses her arms
+    9.55  coin_catch_1           hit       -9  he catches the cent
+   10.85  hanger_wood            hit       -8  the empty hanger swings
+   12.16  hmm_man                hit      -11  he thinks, hand on chin
+   12.89  amb_kitchen_evening    bed      -23  kitchen in the evening
+   12.94  light_switch_1         hit       -8  evening: the lamp comes on
+   13.78  idea_ding              hit       -8  the idea: finger up
+   17.22  phone_typing_1         bed      -14  he types the amount and the note
+   18.44  amb_kitchen_day        bed      -24  kitchen, morning again
+   18.64  send_swoosh_1          hit       -6  he presses Envoyer
+   18.69  paper_tear             hit      -10  a calendar leaf: day 1
+   18.94  whoosh_coin_2          whoosh   -12  the cent leaves the phone
+   21.04  phone_typing_2         bed      -15  he types about the dog
+   21.80  dog_whine              hit       -8  the dog sighs
+   22.62  amb_livingroom         bed      -22  her living room
+   22.62  whoosh_3               whoosh   -10  to her flat
+   22.96  cloth_rustle           hit      -13  she leans to the phone
+   23.24  notif_ding_2           hit       -7  another cent arrives
+   23.63  notif_ding_3           hit       -8  and another
+   24.48  hm_woman               hit       -9  a small smile
+   25.16  amb_kitchen_day        bed      -24  kitchen, morning
+   25.16  whoosh_4               whoosh   -10  back to him
+   25.70  grunt_man              hit      -10  he stretches: a sport
+   26.54  coin_toss_2            hit      -10  he tosses the cent
+   26.92  flip_clock             hit       -6  the flip clock turns to 8:00
+   27.04  alarm_beep             bed      -12  8 o'clock
+   27.59  coin_flick_2           hit       -5  flick of the day
+   27.89  whoosh_5               whoosh   -12  the cent flies off
+   28.22  shiver_man             hit       -9  he shivers without his sweat
+   29.94  blender                bed       -8  the blender roars
+   30.06  gasp_man               hit       -8  he jumps
+   30.26  amb_kitchen_evening    bed      -23  evening
+   30.26  light_switch_2         hit       -9  evening again
+   30.60  tv_dull                bed      -14  a dull series on TV
+   31.58  paper_flutter_2        bed      -12  six months of calendar leaves
+   31.68  amb_kitchen_day        bed      -24  morning
+   32.64  phone_ring             bed       -8  his phone rings
+   34.31  phone_pickup           hit       -9  he picks up
+   34.56  amb_office             bed      -20  anti-fraud floor
+   34.56  whoosh_6               whoosh    -8  riser into the bank's office
+   34.82  keyboard_office        bed      -16  Valérie types
+   37.18  bass_thump_2           hit       -9  bass under the stamp
+   37.18  stamp_thud             hit       -5  SIGNALÉ stamps the screen
+   37.92  washing_machine        bed      -10  the little washing machine spins
+   38.92  amb_kitchen_day        bed      -24  kitchen
+   38.92  whoosh_7               whoosh   -10  back to him
+   39.20  gulp                   hit       -7  he gulps
+   42.12  wood_knock             hit       -9  he points at the hanger, it swings
+   42.60  amb_office             bed      -20  anti-fraud floor
+   42.60  whoosh_8               whoosh   -10  to Valérie
+   44.28  laugh_woman            bed       -9  Valérie bursts out laughing
+   47.58  laugh_group            bed      -10  the colleagues pop up and laugh
+   48.66  amb_kitchen_evening    bed      -23  40 minutes on the phone: evening
+   49.20  clock_fast             bed      -10  the clock hands race
+   50.28  amb_kitchen_day        bed      -24  two days later, morning
+   51.46  coin_catch_2           hit       -7  a cent flies in, he catches it
+   52.36  cash_register          hit       -6  +0,01 € from Valérie
+   54.60  amb_livingroom         bed      -22  her living room, she wears the sweat
+   57.52  ui_unblock             hit       -7  she unblocks him
+   59.40  amb_kitchen_evening    bed      -23  his kitchen, golden hour
+   59.60  phone_buzz             hit       -8  her message buzzes, ignored
+   61.34  coin_flick_3           hit       -5  he flicks a cent to Valérie
+   63.73  send_swoosh_2          hit       -7  Pizza ou sushi ce soir ? sent
+
+RESULT: PASS

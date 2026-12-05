@@ -1,0 +1,84 @@
+[
+ {
+  "i": 0,
+  "dt": 0.0,
+  "sfx": "amb_tokyo_street_morning",
+  "db": -18,
+  "kind": "bed",
+  "event": "Tokyo shopping street ambience, birds, distant voices",
+  "dur": 2.6,
+  "fade": 0.3
+ },
+ {
+  "i": 0,
+  "dt": 0.05,
+  "sfx": "bicycle_bell",
+  "db": -10,
+  "kind": "hit",
+  "event": "a bicycle bell in the street on frame 0"
+ },
+ {
+  "i": 0,
+  "dt": 0.2,
+  "sfx": "whoosh_push_in",
+  "db": -12,
+  "kind": "whoosh",
+  "event": "fast push-in on the calendar board"
+ },
+ {
+  "i": 3,
+  "dt": 0.0,
+  "sfx": "cloth_move_point",
+  "db": -14,
+  "kind": "hit",
+  "event": "the woman points at the board"
+ },
+ {
+  "i": 5,
+  "dt": -0.15,
+  "sfx": "paper_page_tear",
+  "db": -6,
+  "kind": "hit",
+  "event": "the calendar page tears off and flips to 10"
+ },
+ {
+  "i": 5,
+  "dt": 0.0,
+  "sfx": "bass_thump_soft",
+  "db": -10,
+  "kind": "hit",
+  "event": "bass under the 10"
+ },
+ {
+  "i": 5,
+  "dt": 0.05,
+  "sfx": "sparkle_chime",
+  "db": -12,
+  "kind": "hit",
+  "event": "the 10 shines"
+ },
+ {
+  "i": 7,
+  "dt": 0.0,
+  "sfx": "pop_cartoon",
+  "db": -8,
+  "kind": "hit",
+  "event": "the small blue 9 page pops in"
+ },
+ {
+  "i": 8,
+  "dt": 0.05,
+  "sfx": "marker_cross_swipe",
+  "db": -6,
+  "kind": "hit",
+  "event": "red cross painted over the 9, two strokes"
+ },
+ {
+  "i": 8,
+  "dt": 0.3,
+  "sfx": "woman_giggle_short",
+  "db": -12,
+  "kind": "hit",
+  "event": "the woman giggles"
+ }
+]

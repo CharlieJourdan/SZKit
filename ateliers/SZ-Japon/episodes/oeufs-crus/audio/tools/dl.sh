@@ -1,0 +1,1 @@
+dl(){ curl -sL -o "sfx_raw/$1.wav" "$2"; s=$(stat -c %s "sfx_raw/$1.wav"); if [ "$s" -lt 2000 ]; then echo "FAIL $1"; rm "sfx_raw/$1.wav"; else printf '%s\t%s\t%s\n' "$1" "$3" "$4" >> tools/manifest.tsv; fi; }

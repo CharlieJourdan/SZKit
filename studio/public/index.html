@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio SZ</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="mark">SZ</span><span class="name">Studio</span></a>
+  <div id="pulse" class="pulse" title="Lien avec le Studio"></div>
+  <nav>
+    <button class="btn primary" data-open="nouvelle">+ Nouvelle vidéo</button>
+    <button class="btn ghost" data-open="reglages">Réglages</button>
+    <button class="btn ghost" data-open="profils">Profils Claude</button>
+  </nav>
+</header>
+<div id="banner"></div>
+<main id="app"><p class="muted pad">Chargement…</p></main>
+<div id="modal" class="modal" hidden><div class="sheet" role="dialog" aria-modal="true"><button class="x" data-close aria-label="Fermer">×</button><div id="modal-body"></div></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+ "track": "audio/music/one_more_for_the_road.mp3",
+ "source": "epidemic:064e1173-b786-3c88-aff8-54634d95382c",
+ "hook_end": 13.6,
+ "sections": [
+  {
+   "film_t": 0,
+   "track_t": 18.52
+  },
+  {
+   "film_t": 43.5,
+   "track_t": 86.97
+  }
+ ],
+ "xfade": 0.25,
+ "lu_under_voice": -12.2,
+ "hook_boost": [
+  0,
+  3.6,
+  2
+ ],
+ "duck": 3,
+ "holes": [
+  {
+   "t0": 42.0,
+   "t1": 43.4,
+   "db": -18
+  }
+ ],
+ "dips": [
+  {
+   "t0": 36.9,
+   "t1": 38.1,
+   "db": -6
+  }
+ ]
+}

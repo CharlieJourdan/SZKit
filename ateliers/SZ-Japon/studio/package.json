@@ -1,0 +1,10 @@
+{
+  "name": "sz-japon-studio",
+  "private": true,
+  "dependencies": {
+    "remotion": "4.0.532",
+    "@remotion/cli": "4.0.532",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}

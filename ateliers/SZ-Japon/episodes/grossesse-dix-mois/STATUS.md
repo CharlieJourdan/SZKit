@@ -1,0 +1,35 @@
+# grossesse-dix-mois status
+- 2026-12-04 source découpée plan par plan (refs/SOURCE_BREAKDOWN.md, 26 plans)
+- 2026-12-04 design v1, script v1 (texte et voix du directeur, définitifs)
+- 2026-12-04 voix take_v1 (livrée, non retouchée), timeline préparée : similarité 0,9885, 2 différences lues (leurs/leur), 245 mots/min, niveaux OK
+- 2026-12-04 Gate A: approved (script v1, 2026-12-04)
+- 2026-12-04 voice take v1 (livrée), timeline ok (similarity 0.9885, 2 differences read: leurs/leur ×2)
+- 2026-12-04 Path: catalog (skyline, news_street, cars, cast_civil, crowd, war_kit calendar) + décors neufs japonais ; le directeur veut que ça ressemble vraiment au Japon et autorise à inventer
+- 2026-12-04 Budget cap: 5 $ (voice + images) · Spent: 0 of 5 $
+- Look targets route: B API (Gemini)
+- 2026-12-04 chemin, plafond 5 $ et premier lot (6 images, ~0,30 $) confirmés par le directeur
+- 2026-12-04 lot 1 NON généré : la clé Gemini est sur un projet sans facturation (quota gratuit = 0 pour les images). Rien dépensé. Spent: 0 of 5 $
+- en attente : facturation activée par le directeur (aistudio.google.com), ou autre route (A à la main / C ElevenLabs)
+- 2026-12-04 consigne du directeur : toujours prendre l option recommandée du kit sans demander → route images = B (API Gemini, recommandée) ; en attente de la facturation Google, que seul le directeur peut activer
+- 2026-12-04 facturation Gemini activée par le directeur ; lot 1a : 3 fiches personnages 2K générées. Spent: 0.15 of 5 $
+- 2026-12-04 lot 1b : 3 candidates d ancre de style 2K générées. Spent: 0.30 of 5 $
+- Style anchor: refs/A02_anchor_low.jpg (approved 2026-12-04)
+- 2026-12-04 lot 2 : 5 fiches décors 1K + 2 images clés 2K générées. Spent: 0.57 of 5 $
+- 2026-12-04 gate open ; cast : japonaise, americaine, medecin (cast/costumes_civil.js, 4 tailles de ventre), planche qc/grossesse-dix-mois/cast/vs_hero.jpg
+- 2026-12-04 camera plan v1 (camera.md), état lumière tokyo (copie de hill) ; en cours : sets/tokyo_street.js + props/calendar.js (builder, brief briefs/tokyo_street.md)
+- 2026-12-04 Délégation (relayée par la session parente, mots de l'utilisateur : « A partir de maintenant valide tout de A à Z jusqu'à la vidéo finale ») : validations faites par Claude selon la checklist du kit, notées « approved by delegation ». Limites : plafond 5 $, rien d'autre de payant, aucun upload, voix intouchée.
+- 2026-12-04 Rue de Tokyo + calendrier construits (sets/tokyo_street*.js, props/calendar.js) ; soleil tokyo réglé à D(-0.62, 0.62, 0.48) pour éclairer la route ; accroche montée dans film.js.
+- Look frame: shown 2026-12-04 (qc/grossesse-dix-mois/look/r5/sheet.jpg) ; approved by delegation : lookcheck pass (médiane 0.411 vs ancre 0.409, 4 images), grille 9/9, sous-titres hors des sujets. Écarts connus avec A02 : pas de grande façade éclairée à gauche, rue en profondeur peu visible derrière la Japonaise.
+- Camera plan: approved by delegation 2026-12-04 (camera.md v1 ; cadre 0 reculé à 6,3 m pour tenir la tête à ~13 %).
+- 2026-12-04 Son : outils tools/music.py et tools/mix.py écrits ; 8 musiques mesurées (audio/KIT.md) ; musique choisie tiny_trot (approved by delegation : grille de temps la plus fiable, temps fort sur « dix », fin nette ; non écoutée par une personne) ; téléchargements Epidemic approuvés par délégation (1 musique + ~90 bruitages) ; 90 événements écrits (audio/events.json, events_p2.json) ; kit de bruitages en cours.
+- 2026-12-04 Kit de bruitages : 89 sons Epidemic (audio/sfx/kit.json), 1 laissé de côté (acclamation finale, pas de voix adaptée). Premier mixage complet : tous les contrôles passent (-14,1 LUFS, crête -2,3 dBTP, musique 14,2 LU sous la voix, 1,36 son/s). Non écouté par une personne. brand/signature.wav absent (pas de son signature).
+- Maison aux deux salons construite (sets/two_rooms*.js) ; film monté 0–48 s en aperçu (qc/grossesse-dix-mois/anim/).
+- 2026-12-04 Cabinet du médecin (sets/clinic.js) et avenue de New York (sets/ny_avenue.js) construits ; film entier monté (film.js, 5 passages d'un lieu à l'autre sous un flash, tous listés) ; camera.md passé en v2 (tel que construit).
+- Animatic: shown 2026-12-04 (qc/grossesse-dix-mois/anim/animatic.mp4 + strip_0…4.jpg) ; approved by delegation après 1 tour de corrections : cartons « 36 » coupés en haut (cadre large relevé), fin trop courte (film_dur 65,6 s = dernier mot + 1,35 s), les deux femmes cachaient le 10 et le 9 à la fin (remontée réduite, après le dernier mot).
+- Gate B: approved by delegation 2026-12-04 (accroche avec musique et bruitages : le 10 arrive à 1,1 s sur « dix », le 9 barré sur « neuf », couche de bruitages des 5,5 premières secondes 7,3 LU sous la voix). Non écoutée ni regardée en mouvement par une personne.
+- 2026-12-04 Contrôles kit : --camcheck pass (qc/grossesse-dix-mois/camcheck3.txt : aucune caméra immobile, 5 coupes listées, profondeur de champ 100 %) ; framecheck 17 écarts acceptés (framecheck4.txt) : grosses têtes pendant les 5 flashs de passage (28,1–28,3 · 31,8–32,0 · 34,0 · 48,35–48,7 · 49,06–49,2 s), visage de l'Américaine dans la bande des sous-titres pendant des plans larges ou des glissements (2,8 · 5,33 · 9,22 · 12,77 · 27,15 · 45,82 s), tête coupée par le bord en plein glissement (5,48 · 17,81 s).
+- 2026-12-04 Rendu final : out/picture.mp4 (s=2, flou de mouvement, crf 14 ; 1968 images, 5,9 s/image, 3 h 15 : machine partagée) → out/base.mp4 → out/final.mp4 (1080×1920, 30 i/s, 65,59 s, 191 Mo) + out/preview_720p.mp4. Couche finale : aucune (brand/ vide : pas de filigrane, de carton de fin ni de son signature), donc final = base.
+- 2026-12-04 Contrôles finaux : -14,1 LUFS, crête -2,1 dBFS (mix : -2,3 dBTP) ; 0 passage noir ; sauts d'image seulement aux coupes listées ; voix comprise mot pour mot sous le mixage (transcription) ; longueur = dernier mot 64,24 + 1,35 s ; feuille des bruitages lue son par son (qc/grossesse-dix-mois/final/sfx_sheet_*.jpg, sfx/cues.txt) : 1 son retiré car plus d'action à l'image (pas du médecin), 88 sons restants, mixage refait, tous les contrôles passent.
+- Gate C: approved by delegation 2026-12-04. Vu en bandes 2 images/s (qc/grossesse-dix-mois/final/strip_*.jpg) et bande sans sous-titres de la chute à la fin (final/twist_nocap_strip.jpg) : l'astuce se comprend sans le son (calendrier 9 barré → rangées de 4 cubes → 40 roses numérotés 1 à 10 face à 40 bleus numérotés 1 à 9). Points faibles connus, non corrigés : personne n'a écouté le mixage ni vu le film en mouvement ; ambiances pas enregistrées au Japon ni à New York ; pas d'acclamation finale ; on voit peu l'avenue de New York ; la Japonaise sort du cadre dès 0,5 s dans l'accroche ; un « zip » de mètre ruban reste sur la levée des cartons 36.
+- 2026-12-04 Miniature : out/thumb.png (= thumb_a, le 10 et le 9) + thumb_b, thumb_c ; texte « MÊME DATE DE TERME » en Arial Black (Montserrat ne se remplissait pas avec ffmpeg). Fiche d'upload : UPLOAD.md. Aucun upload fait.
+- Spent: 0.57 of 5 $ (inchangé ; aucun appel payant depuis le lot 2).

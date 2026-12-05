@@ -1,0 +1,560 @@
+[
+ {
+  "name": "amb_paddock_evening",
+  "source": "epidemic:a053931f-e388-4f97-b187-20ed3cf85054",
+  "title": "Ambience, Birdsong, Rural France, Evening, Birds, Quiet",
+  "event": "",
+  "start": 0,
+  "len": 30.0,
+  "kind": "bed"
+ },
+ {
+  "name": "amb_racetrack_crowd",
+  "source": "epidemic:94b65cda-8ed4-42a1-9c47-a73560ab4e61",
+  "title": "Ambience, Sport, Cheltenham Festival, Crowds, Between Races, Race Track, United Kingdom 01",
+  "event": "",
+  "start": 0,
+  "len": 30.0,
+  "kind": "bed"
+ },
+ {
+  "name": "amb_rain_heavy",
+  "source": "epidemic:2473e044-9251-407e-a8bf-0244baa9441b",
+  "title": "Rain, Concrete, Heavy, On Asphalt",
+  "event": "",
+  "start": 0.057,
+  "len": 30.0,
+  "kind": "bed"
+ },
+ {
+  "name": "amb_rain_light",
+  "source": "epidemic:acd0ae6b-158f-4cc0-b9b3-8a1526d57cc4",
+  "title": "Rain, General, Starting, Light To Medium, Wind In Trees, Dripping Details",
+  "event": "",
+  "start": 0.13,
+  "len": 30.0,
+  "kind": "bed"
+ },
+ {
+  "name": "bass_boom",
+  "source": "epidemic:d106e784-e06e-4673-ae48-a36e145a715d",
+  "title": "Designed, Boom, Impact, Dark, Cinematic, Low HIt",
+  "event": "",
+  "start": 0.0,
+  "len": 3.2,
+  "kind": "hit"
+ },
+ {
+  "name": "bass_thump_1",
+  "source": "epidemic:8b884170-f07c-4bc7-96a5-c03b7e7286b5",
+  "title": "Designed, Boom, Bass, Boom, Low, Thump",
+  "event": "",
+  "start": 0,
+  "len": 1.892,
+  "kind": "hit"
+ },
+ {
+  "name": "bass_thump_2",
+  "source": "epidemic:6d82b75c-2d2f-40b3-9e1b-4d822c1173d5",
+  "title": "Designed, Boom, Low Hit",
+  "event": "",
+  "start": 0,
+  "len": 1.929,
+  "kind": "hit"
+ },
+ {
+  "name": "bell_small",
+  "source": "epidemic:dbfce0fc-ba2e-4344-968a-1e9f20523ac3",
+  "title": "Bells, Handbell, Small, Reception Desk Bell, Single Ring",
+  "event": "",
+  "start": 0.062,
+  "len": 0.562,
+  "kind": "hit"
+ },
+ {
+  "name": "body_stumble",
+  "source": "epidemic:e745c9bc-7b46-4a35-be38-4aa8c21d3166",
+  "title": "Cloth, Impact, Shorts, Drop On Wood",
+  "event": "",
+  "start": 0.165,
+  "len": 0.412,
+  "kind": "hit"
+ },
+ {
+  "name": "brush_swish_1",
+  "source": "epidemic:2afdbeb5-01fd-4adc-89c3-d072a364c7ec",
+  "title": "Tools, Hand, Paintbrush, Single Stroke",
+  "event": "",
+  "start": 0.013,
+  "len": 0.257,
+  "kind": "hit"
+ },
+ {
+  "name": "brush_swish_2",
+  "source": "epidemic:8f267b70-3413-4fae-8955-a704d061bbbe",
+  "title": "Tools, Hand, Paintbrush, Strokes On Wall",
+  "event": "",
+  "start": 1.215,
+  "len": 0.597,
+  "kind": "hit"
+ },
+ {
+  "name": "car_passby_1",
+  "source": "epidemic:c75bad7c-a617-4c54-8beb-5efed7b30d88",
+  "title": "Vehicles, Racing, Old Race Car, Pass By, Fast, Birds",
+  "event": "",
+  "start": 4.6,
+  "len": 4.6,
+  "kind": "bed"
+ },
+ {
+  "name": "car_passby_2",
+  "source": "epidemic:84035ba0-0515-4c96-881d-35f7f1bba146",
+  "title": "Vehicles, Racing, Old Race Car, Idle, Exhaust, Drive Away",
+  "event": "",
+  "start": 18.6,
+  "len": 5.6,
+  "kind": "bed"
+ },
+ {
+  "name": "car_passby_3",
+  "source": "epidemic:a30bdcbf-693d-4ff6-b9c4-d503f4be1710",
+  "title": "Vehicles, Racing, Old Race Car, Approach, Stop, Idle",
+  "event": "",
+  "start": 10.6,
+  "len": 3.5,
+  "kind": "bed"
+ },
+ {
+  "name": "car_passby_4",
+  "source": "epidemic:766e5cb3-7245-4e85-b6bd-133eb3561b42",
+  "title": "Vehicles, Car, Fiat 600 1955, City Car, Pass By, Fast",
+  "event": "",
+  "start": 14.0,
+  "len": 3.4,
+  "kind": "bed"
+ },
+ {
+  "name": "cloth_rustle",
+  "source": "epidemic:4e9f7218-a9a1-4bb5-9563-d808edb6482c",
+  "title": "Cloth, Movement, Fast 04",
+  "event": "",
+  "start": 0.532,
+  "len": 1.195,
+  "kind": "hit"
+ },
+ {
+  "name": "crowd_gasp",
+  "source": "epidemic:2c6b5030-e950-47a8-a03b-aefbe7ebd05f",
+  "title": "Crowds, Reaction, Medium, Gasps, Surprised",
+  "event": "",
+  "start": 0.3,
+  "len": 1.6,
+  "kind": "hit"
+ },
+ {
+  "name": "crowd_laugh",
+  "source": "epidemic:14f1dd7e-7ce6-4a23-88ec-b5482f7311ea",
+  "title": "Crowds, Laughter, Crowd Laughs, Small Medium Group 03",
+  "event": "",
+  "start": 0.115,
+  "len": 5.885,
+  "kind": "bed"
+ },
+ {
+  "name": "crowd_ooh",
+  "source": "epidemic:eec1a058-ff9d-4df7-b83b-a1b2fdee907b",
+  "title": "Crowds, Loop Group, TV Audience, Ooh 02",
+  "event": "",
+  "start": 0.315,
+  "len": 1.846,
+  "kind": "hit"
+ },
+ {
+  "name": "curl_drop",
+  "source": "epidemic:1139a7da-eefc-4413-b913-cb1a5ad00115",
+  "title": "Toys, Misc, Plastic, Drop On Floor",
+  "event": "",
+  "start": 0.051,
+  "len": 0.394,
+  "kind": "hit"
+ },
+ {
+  "name": "engine_idle_vintage",
+  "source": "epidemic:9f3f0466-0953-40b7-8268-0a40874f44d2",
+  "title": "Vehicles, Racing, Old Race Car, Idle, Front",
+  "event": "",
+  "start": 0.032,
+  "len": 30.0,
+  "kind": "bed"
+ },
+ {
+  "name": "engine_rev_scream",
+  "source": "epidemic:ad262880-0a62-4880-9087-06ddb737aa19",
+  "title": "Vehicles, Interior, Car, Old, Motor, High Rpm 01",
+  "event": "",
+  "start": 11.9,
+  "len": 4.2,
+  "kind": "bed"
+ },
+ {
+  "name": "engine_start_roar",
+  "source": "epidemic:1fc0b1f7-ed51-4d57-b284-e20dd50da9cf",
+  "title": "Vehicles, Racing, Old Race Car, Idle, Rev, Drive Away, Exhaust",
+  "event": "",
+  "start": 1.0,
+  "len": 10.0,
+  "kind": "hit"
+ },
+ {
+  "name": "flag_snap",
+  "source": "epidemic:6488d973-1382-4d06-85f7-2895d6188b71",
+  "title": "Cloth, Flap, Designed, Sheet, Large, Flap In Wind",
+  "event": "",
+  "start": 0.499,
+  "len": 1.505,
+  "kind": "hit"
+ },
+ {
+  "name": "flipboard_clack",
+  "source": "epidemic:8822307a-9553-44ef-954b-3f4dc61b33b9",
+  "title": "Wood, Impact, Wooden Blocks, Small, Place Down On Others",
+  "event": "",
+  "start": 0.055,
+  "len": 0.266,
+  "kind": "hit"
+ },
+ {
+  "name": "footsteps_gravel",
+  "source": "epidemic:5268e922-a9d7-4b7f-a0f9-c6aec3f0844b",
+  "title": "Footsteps, Human, Gravel, Male, Normal Tempo",
+  "event": "",
+  "start": 0.043,
+  "len": 10.437,
+  "kind": "bed"
+ },
+ {
+  "name": "gasp_man",
+  "source": "epidemic:7e174dd0-0fe0-4a08-b13a-1d151aa19c13",
+  "title": "Voices, Reaction, Male, Gasp, Shock 01",
+  "event": "",
+  "start": 0.055,
+  "len": 0.351,
+  "kind": "hit"
+ },
+ {
+  "name": "glass_squeak",
+  "source": "epidemic:70d0fca1-a0ce-4394-ab9a-c535314ed97b",
+  "title": "Glass, Friction, Finger Rub And Squeak On Glass Door 01",
+  "event": "",
+  "start": 0.459,
+  "len": 0.452,
+  "kind": "hit"
+ },
+ {
+  "name": "glint_ting",
+  "source": "epidemic:1dd7f999-152c-4b7e-8e32-6e89136b455b",
+  "title": "User Interface, Misc, Pings, Tings, Triangle, High, Tings",
+  "event": "",
+  "start": 0,
+  "len": 0.651,
+  "kind": "hit"
+ },
+ {
+  "name": "gouge_cut_1",
+  "source": "epidemic:2c148984-51da-467e-b7a2-44ad3ff877c4",
+  "title": "Stanley Knife, Scoring Knife, Cut Wood 02",
+  "event": "",
+  "start": 0.033,
+  "len": 0.482,
+  "kind": "hit"
+ },
+ {
+  "name": "gouge_cut_2",
+  "source": "epidemic:296fd25d-86e0-4988-b666-10e4399e0949",
+  "title": "Tools, Hand, Stanley Knife, Scoring Knife, Cut Wood",
+  "event": "",
+  "start": 0.213,
+  "len": 0.845,
+  "kind": "hit"
+ },
+ {
+  "name": "gouge_cut_3",
+  "source": "epidemic:cfeeeec1-686e-473e-a3ce-49042a4ec9b5",
+  "title": "Pumpkin, Cut, Knife, Halloween 04",
+  "event": "",
+  "start": 0.115,
+  "len": 0.272,
+  "kind": "hit"
+ },
+ {
+  "name": "gouge_cut_4",
+  "source": "epidemic:62b291aa-d233-4808-a21f-b9fac7d065b1",
+  "title": "Pumpkin, Cut, Knife, Halloween 03",
+  "event": "",
+  "start": 0.056,
+  "len": 0.498,
+  "kind": "hit"
+ },
+ {
+  "name": "gravel_spray",
+  "source": "epidemic:1c1aee2a-b5fc-4b3e-9c4b-39792b046b41",
+  "title": "Vehicles, Brake, Car, Approach, Dirt, Gravel, Skid, Stop, Fast",
+  "event": "",
+  "start": 0.9,
+  "len": 2.4,
+  "kind": "hit"
+ },
+ {
+  "name": "hat_slap",
+  "source": "epidemic:ae45c851-8055-49a7-a768-26ca24229b87",
+  "title": "Cloth, Impact, Shorts, Drop On Floor 01",
+  "event": "",
+  "start": 0.07,
+  "len": 0.396,
+  "kind": "hit"
+ },
+ {
+  "name": "hay_crash",
+  "source": "epidemic:a4fe4f7f-cf3d-4df3-acee-9abc7e57434c",
+  "title": "Vegetation, Grass, Hay, Small Pile Of Hay, Interior, Pick Up, Impact, Stack Of Hay, Hard",
+  "event": "",
+  "start": 26.288,
+  "len": 2.4,
+  "kind": "hit"
+ },
+ {
+  "name": "impact_wrench",
+  "source": "epidemic:3f56e94b-3e9e-4cb3-979b-e970e58edf2a",
+  "title": "Tools, Hand, Ratchet Wrench Fast Turn Click",
+  "event": "",
+  "start": 0,
+  "len": 7.319,
+  "kind": "bed"
+ },
+ {
+  "name": "laugh_man_short",
+  "source": "epidemic:c693643b-dadf-4998-b48d-b76c0c10df8a",
+  "title": "Voices, Laugh, Male, Chuckle",
+  "event": "",
+  "start": 0.773,
+  "len": 0.338,
+  "kind": "hit"
+ },
+ {
+  "name": "metal_tool_clink",
+  "source": "epidemic:90eba5cf-65d8-4ed3-8bcb-9846a3f39ea4",
+  "title": "Tools, Hand, Monkey Wrench, Down On Ground",
+  "event": "",
+  "start": 0.101,
+  "len": 0.2,
+  "kind": "hit"
+ },
+ {
+  "name": "radio_crackle",
+  "source": "epidemic:6391b4ec-4ea5-475f-b17b-05d1d4d99348",
+  "title": "Communications, Static, Analog, Tuning, Radio, Buzz, Noise, MW",
+  "event": "",
+  "start": 15.6,
+  "len": 5.0,
+  "kind": "bed"
+ },
+ {
+  "name": "rain_drops_plip",
+  "source": "epidemic:b756f9f4-7e47-48df-a8d9-50c487c4affc",
+  "title": "Water, Drip, Single Drop Falling",
+  "event": "",
+  "start": 7.6,
+  "len": 12.0,
+  "kind": "bed"
+ },
+ {
+  "name": "riser_short",
+  "source": "epidemic:566b642a-4341-4ad7-961a-d25000cf8341",
+  "title": "Designed, Riser, Cymbal, Reverse, Crescendo, Suspense, Climax 02",
+  "event": "",
+  "start": 0.914,
+  "len": 0.686,
+  "kind": "hit"
+ },
+ {
+  "name": "shout_man_angry",
+  "source": "epidemic:afd19aa4-016f-419c-9436-342ab523c9bc",
+  "title": "Voices, Scream, Male 06, Attack, Yell, Shout, Growl 01",
+  "event": "",
+  "start": 0.0,
+  "len": 1.7,
+  "kind": "hit"
+ },
+ {
+  "name": "steering_creak",
+  "source": "epidemic:e456ac6d-39eb-4b57-81b1-1e0d4f61ba0c",
+  "title": "Leather, Creak, Rub Hard, Squeak 01",
+  "event": "",
+  "start": 0.859,
+  "len": 0.374,
+  "kind": "hit"
+ },
+ {
+  "name": "stomp_foot",
+  "source": "epidemic:d0060ba0-ae43-4081-9bde-03d6f37c8409",
+  "title": "Footsteps, Human, On Ground, Boot, Dirt",
+  "event": "",
+  "start": 0,
+  "len": 0.365,
+  "kind": "hit"
+ },
+ {
+  "name": "stopwatch_tick",
+  "source": "epidemic:6467596e-741a-487d-8804-e5c2d242321f",
+  "title": "Clocks, Tick, Small Pocket Watch, Ticking",
+  "event": "",
+  "start": 0,
+  "len": 28.79,
+  "kind": "bed"
+ },
+ {
+  "name": "thunder_crack",
+  "source": "epidemic:0063b70b-3cee-4c8b-8166-89ea6afc12f3",
+  "title": "Weather, Thunder, Loud Clap Lightning Strike",
+  "event": "",
+  "start": 0.0,
+  "len": 5.5,
+  "kind": "hit"
+ },
+ {
+  "name": "thunder_far",
+  "source": "epidemic:85524c68-6cba-453e-810d-0a84fbf56414",
+  "title": "Weather, Thunder, Tropical, Distant Thunder, Rolling Thunder 03",
+  "event": "",
+  "start": 2.6,
+  "len": 6.5,
+  "kind": "hit"
+ },
+ {
+  "name": "tyre_skid_long",
+  "source": "epidemic:bc7f5713-beed-468e-b116-a198fefe2d3e",
+  "title": "Vehicles, Skid, Peugeot, Drive, Accelerate, Depart, Slip, Tire, Drift, Screech 02",
+  "event": "",
+  "start": 0.8,
+  "len": 3.2,
+  "kind": "hit"
+ },
+ {
+  "name": "tyre_squeal_short",
+  "source": "epidemic:46bf6fed-2948-41fa-878d-3354031c7d9a",
+  "title": "Vehicles, Brake, Car, Tire Squeal, Brake Skid 02",
+  "event": "",
+  "start": 0.096,
+  "len": 1.569,
+  "kind": "hit"
+ },
+ {
+  "name": "umbrella_open",
+  "source": "epidemic:f224ece7-3e7e-4248-b02f-0997ca96e873",
+  "title": "Objects, Umbrella Large, Open",
+  "event": "",
+  "start": 0.032,
+  "len": 0.734,
+  "kind": "hit"
+ },
+ {
+  "name": "water_rush",
+  "source": "epidemic:259a0a2a-186f-42ab-ad65-0becf74f80d7",
+  "title": "Vehicles, Car, Tatra T603 V8, Drive Away, Normal Speed, Wet Road",
+  "event": "",
+  "start": 12.6,
+  "len": 6.0,
+  "kind": "bed"
+ },
+ {
+  "name": "water_splash_big",
+  "source": "epidemic:470465e0-f601-4c9e-bd29-2307c92a9bbf",
+  "title": "Vehicles, Car, Audi Q5, Exterior, Fast Pass Through Water Puddle",
+  "event": "",
+  "start": 2.5,
+  "len": 3.2,
+  "kind": "hit"
+ },
+ {
+  "name": "water_spray_hiss",
+  "source": "epidemic:764d8732-59ca-4648-9b29-68eb5b55ddaf",
+  "title": "Water, Spray, Hose, Spray Onto Hard Ground",
+  "event": "",
+  "start": 0.4,
+  "len": 11.0,
+  "kind": "bed"
+ },
+ {
+  "name": "wheelspin_wet",
+  "source": "epidemic:e61d80ba-8f79-4e4e-b273-7d9f995e35c1",
+  "title": "Vehicles, Skid, Ice, Wheel Spin, Distant, Approaching, Wheel Stutter",
+  "event": "",
+  "start": 5.2,
+  "len": 3.0,
+  "kind": "bed"
+ },
+ {
+  "name": "whistle_cuckoo",
+  "source": "epidemic:a9bb128a-9940-48b6-8c26-34c3c42effca",
+  "title": "Cartoon, Whistle, Slide, Descend Then Ascend",
+  "event": "",
+  "start": 0,
+  "len": 0.516,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_dark",
+  "source": "epidemic:689b1489-8811-4963-a9af-28187d5c7486",
+  "title": "Swooshes, Whoosh, Deep, Low, Cinematic",
+  "event": "",
+  "start": 0.0,
+  "len": 2.4,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_fast_1",
+  "source": "epidemic:c406a00b-d4b3-42e9-ba76-707ba5174543",
+  "title": "Swooshes, Whoosh, Designed, Generic, Air",
+  "event": "",
+  "start": 0.1,
+  "len": 0.394,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_fast_2",
+  "source": "epidemic:80b5582a-2908-4e3c-a78c-6b8160655a12",
+  "title": "Swooshes, Swish, Stick, Bendy, Whoosh, Air, Fast 02",
+  "event": "",
+  "start": 0.031,
+  "len": 0.208,
+  "kind": "hit"
+ },
+ {
+  "name": "whoosh_fast_3",
+  "source": "epidemic:f48a88f1-d92f-4875-b751-50eb4cb3d5b7",
+  "title": "Swooshes, Swish, Stick, Bendy, Whoosh, Air, Fast 03",
+  "event": "",
+  "start": 0.068,
+  "len": 0.287,
+  "kind": "hit"
+ },
+ {
+  "name": "wind_rising",
+  "source": "epidemic:383cf888-51e2-4b6f-a1d4-27b13f06ec2f",
+  "title": "Wind, General, Heavy Wind, Trees Rustling",
+  "event": "",
+  "start": 0.0,
+  "len": 14.0,
+  "kind": "bed"
+ },
+ {
+  "name": "wood_crash_debris",
+  "source": "epidemic:7f20a7db-c133-4eee-90ea-12f41a8e1f15",
+  "title": "Wood, Crash & Debris, Impact, Wood, Break 01",
+  "event": "",
+  "start": 3.09,
+  "len": 0.273,
+  "kind": "hit"
+ }
+]

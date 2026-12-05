@@ -1,0 +1,722 @@
+[
+ {
+  "name": "amb_tokyo_street_morning",
+  "source": "epidemic:0599fe1a-f566-468e-b470-719e384e9a37",
+  "title": "Ambience, Town, Street Activity, Voices, Distant Walla, Birds, Traffic, Barcelona",
+  "event": "Tokyo shopping street ambience, birds, distant voices",
+  "start": 51.5,
+  "len": 3.6
+ },
+ {
+  "name": "bicycle_bell",
+  "source": "epidemic:702bcdcf-bbb9-41c0-8881-3c915dc03208",
+  "title": "Bicycle Bell, Ring 12",
+  "event": "a bicycle bell in the street on frame 0",
+  "start": 0.03,
+  "len": 0.725
+ },
+ {
+  "name": "whoosh_push_in",
+  "source": "epidemic:f040a2a4-0570-4a43-bcdb-d0afee3ccdc5",
+  "title": "Swooshes, Whoosh, Softs",
+  "event": "fast push-in on the calendar board",
+  "start": 0.04,
+  "len": 0.74
+ },
+ {
+  "name": "cloth_move_point",
+  "source": "epidemic:00842817-018f-41d3-8c1a-119490de6881",
+  "title": "Cloth, Movement, Coat, Jacket, Thick, Arm Sleeve",
+  "event": "the woman points at the board",
+  "start": 0.99,
+  "len": 0.342,
+  "pad": 0.058
+ },
+ {
+  "name": "paper_page_tear",
+  "source": "epidemic:e86cd981-a794-4d9c-82d9-70228e95a487",
+  "title": "Paper, Rip, Telephone Directory, Yellow Pages, Page Tear Out 04",
+  "event": "the calendar page tears off and flips to 10",
+  "start": 0.07,
+  "len": 0.55
+ },
+ {
+  "name": "bass_thump_soft",
+  "source": "epidemic:b5181a89-b87f-47d0-a67a-548416c5931e",
+  "title": "Rubber, Impact, Balloon, Hit, Short, Deep",
+  "event": "bass under the 10",
+  "start": 0.0,
+  "len": 0.4
+ },
+ {
+  "name": "sparkle_chime",
+  "source": "epidemic:bf81899c-45a9-4b6f-a006-11c32d2040fd",
+  "title": "Magic, Shimmer, Shing, Ringing Chime",
+  "event": "the 10 shines",
+  "start": 0.0,
+  "len": 1.6
+ },
+ {
+  "name": "pop_cartoon",
+  "source": "epidemic:e46407b9-b805-4673-ae8f-f6b01c00ac04",
+  "title": "Cartoon, Pop, Mouth, Finger",
+  "event": "the small blue 9 page pops in",
+  "start": 0.0,
+  "len": 0.4,
+  "pad": 0.0
+ },
+ {
+  "name": "marker_cross_swipe",
+  "source": "epidemic:bc31f107-f60d-49bd-ac8f-feea67f919f8",
+  "title": "Objects, Writing, Marker On Carton Stroke 02",
+  "event": "red cross painted over the 9, two strokes",
+  "start": 0.0,
+  "len": 1.02
+ },
+ {
+  "name": "woman_giggle_short",
+  "source": "epidemic:f0e4f958-3dfb-49a5-8b27-7937b9002123",
+  "title": "Voices, Laugh, Female, Laugh",
+  "event": "the woman giggles",
+  "start": 0.03,
+  "len": 0.89
+ },
+ {
+  "name": "whoosh_paper_transition_1",
+  "source": "epidemic:c406a00b-d4b3-42e9-ba76-707ba5174543",
+  "title": "Swooshes, Whoosh, Designed, Generic, Air",
+  "event": "flash through the 10 into the wall calendar (place change)",
+  "start": 0.055,
+  "len": 0.46
+ },
+ {
+  "name": "whoosh_paper_transition_2",
+  "source": "epidemic:c52cf22f-9ad0-4e26-b841-f5951a4f7526",
+  "title": "Swooshes, Whoosh, Designed, Swoosh, Light",
+  "event": "flash into the calendar, out in the Tokyo street",
+  "start": 0.25,
+  "len": 1.0
+ },
+ {
+  "name": "whoosh_paper_transition_3",
+  "source": "epidemic:b3b02292-f11c-41a8-a7a6-e7d2efdbc3a0",
+  "title": "Swooshes, Whoosh, Short, Wide Noise, Dry",
+  "event": "flash through the 8 to New York",
+  "start": 0.28,
+  "len": 0.67
+ },
+ {
+  "name": "whoosh_paper_transition_4",
+  "source": "epidemic:a951b5b5-4deb-454c-952b-560193d79b99",
+  "title": "Swooshes, Whoosh, Wind",
+  "event": "flash back into the house",
+  "start": 0.035,
+  "len": 0.88
+ },
+ {
+  "name": "whoosh_paper_transition_5",
+  "source": "epidemic:ecae98ed-4fc5-434a-91d2-be2b3c77129e",
+  "title": "Swooshes, Swish, Stick, Swing, Swish Through Air 01",
+  "event": "flash through the 36 card to the doctor's board",
+  "start": 0.035,
+  "len": 0.3
+ },
+ {
+  "name": "amb_room_quiet_day",
+  "source": "epidemic:78f20c29-6714-4f01-ba5c-ad99a825f309",
+  "title": "Clocks, Tick, Old Wall Clock, Room Tone Ambience",
+  "event": "quiet living room ambience, clock, faint birds",
+  "start": 47.5,
+  "len": 19.6
+ },
+ {
+  "name": "phone_ring_short",
+  "source": "epidemic:b430bc2e-3a02-4632-b994-eddec63fd62d",
+  "title": "Alert Tone, Ringtone 02",
+  "event": "both women pick up their phones",
+  "start": 0.0,
+  "len": 1.6
+ },
+ {
+  "name": "phone_pickup_click",
+  "source": "epidemic:36db0a52-1d1b-4bdc-99f3-01a065ba81c4",
+  "title": "Communications, Telephone, Receiver, Pick Up, Plastic, Modern",
+  "event": "phone picked up",
+  "start": 0.16,
+  "len": 0.4
+ },
+ {
+  "name": "two_women_hello_cheer",
+  "source": "epidemic:87165c9c-27bd-457b-bf5d-e17b71d8b2e5",
+  "title": "Voices, Reaction, Female 03, Excited, Surprised, Happy 01",
+  "event": "both wave at each other",
+  "start": 2.18,
+  "len": 0.655
+ },
+ {
+  "name": "wind_chime_small",
+  "source": "epidemic:45c5804a-1520-47c1-8819-6d217f972cf3",
+  "title": "Bells, Misc, Small 02",
+  "event": "Tokyo window: wind chime, tower outside",
+  "start": 0.0,
+  "len": 1.6
+ },
+ {
+  "name": "whoosh_soft_down",
+  "source": "epidemic:2a2a9338-90f9-49e9-8ca7-eabc324714be",
+  "title": "Swooshes, Whoosh, Low, Short 03",
+  "event": "camera glides down through the floor",
+  "start": 0.03,
+  "len": 0.81
+ },
+ {
+  "name": "venetian_blind_open",
+  "source": "epidemic:0fdfc29c-05bf-430c-af96-09fc4a85909a",
+  "title": "Windows, Covering, Blind, Venetian, Up 01",
+  "event": "the American opens her blind",
+  "start": 0.0,
+  "len": 0.657
+ },
+ {
+  "name": "city_siren_distant_night",
+  "source": "epidemic:d44b9d9e-7a11-462d-b4a7-bffb90652903",
+  "title": "Ambience, Urban, City Rumble Night Distant Police Or Ambulance Sirens Traffic",
+  "event": "distant New York night traffic and siren",
+  "start": 150.5,
+  "len": 2.6
+ },
+ {
+  "name": "camera_shutter_click",
+  "source": "epidemic:d8dd8d3d-9d9f-480b-8067-3db6c5fd6a8c",
+  "title": "Communications, Camera, Digital SLR, Sony Alpha, Take Photo, Shutter Click Only",
+  "event": "ultrasound photos lifted",
+  "start": 0.0,
+  "len": 0.379,
+  "pad": 0.021
+ },
+ {
+  "name": "paper_photo_flick",
+  "source": "epidemic:d303c048-246b-4d86-9247-c0b5526d813b",
+  "title": "Photo Album, Small, Pages Flick Through 02",
+  "event": "second photo",
+  "start": 0.085,
+  "len": 0.555
+ },
+ {
+  "name": "shop_door_bell",
+  "source": "epidemic:8df0ecdb-2614-423e-81e1-a8ce66b8585e",
+  "title": "Bells, Misc, Door, Shop Open, Ring",
+  "event": "the doctor waves from his doorway",
+  "start": 0.125,
+  "len": 1.6
+ },
+ {
+  "name": "ping_notification_double",
+  "source": "epidemic:75a73c70-d0bd-43e3-bdf4-2eb525b511f6",
+  "title": "User Interface, Misc, Pings, Tings, Generic, Notification, Tings",
+  "event": "both due-date tags light up",
+  "start": 0.0,
+  "len": 1.115
+ },
+ {
+  "name": "cloth_rustle_jump",
+  "source": "epidemic:ee145111-35b9-47f9-91a0-caf7e05e6839",
+  "title": "Cloth, Movement, Trousers, Shake",
+  "event": "they get ready to jump",
+  "start": 0.0,
+  "len": 0.921
+ },
+ {
+  "name": "cheer_two_women_yay",
+  "source": "epidemic:bb7b2d98-2b2b-488f-9e62-5cb5e62752b9",
+  "title": "Voices, Cheer, Female 03, Cheering, Shouting, Happy, Excited, Surprised, Happy 02",
+  "event": "both jump for joy",
+  "start": 3.85,
+  "len": 0.725
+ },
+ {
+  "name": "sparkle_magic_short",
+  "source": "epidemic:61697fd3-afbd-4ed4-8f4b-1efbd283ab52",
+  "title": "Musical, Chime, Twinkle, Wood, Positive 04",
+  "event": "sparkle",
+  "start": 0.0,
+  "len": 1.51
+ },
+ {
+  "name": "pages_flutter_many",
+  "source": "epidemic:71e0d2bd-e82a-4a72-961d-5058e8d12f1f",
+  "title": "Paper, Flutter, Paper Sheets, Many, Wobble",
+  "event": "calendar pages fly off, time passes",
+  "start": 0.11,
+  "len": 2.8
+ },
+ {
+  "name": "clock_ticking_fast",
+  "source": "epidemic:695dccc9-4001-4e6c-9e0d-31762b4e0a57",
+  "title": "Clocks, Tick, Antique Desk Clock, Ticking Fast",
+  "event": "time passing",
+  "start": 0.0,
+  "len": 2.2
+ },
+ {
+  "name": "low_hum_strange",
+  "source": "epidemic:8289d494-60b1-47e4-a6bd-92452c2b73de",
+  "title": "Electricity, Buzz & Hum, Fluorescent Light, Buzz & Short, Power Up, Light Switch, Off 01",
+  "event": "lamp flickers: something strange",
+  "start": 0.05,
+  "len": 1.15
+ },
+ {
+  "name": "footsteps_tatami_soft",
+  "source": "epidemic:3353664b-c1e8-4361-abfb-98dceefb55c7",
+  "title": "Footsteps, Human, Linoleum, Sock, Medium",
+  "event": "the Japanese woman walks to her calendar",
+  "start": 0.89,
+  "len": 2.2
+ },
+ {
+  "name": "page_flip_single_1",
+  "source": "epidemic:fad4c6c0-b06c-4435-b2c5-28901f3726ad",
+  "title": "Paper, Handle, Notepad, Front, Laminated, Page Turn, Single",
+  "event": "wall calendar flips to 6",
+  "start": 0.04,
+  "len": 0.475
+ },
+ {
+  "name": "page_flip_single_2",
+  "source": "epidemic:ffd6737b-c2b6-4454-b803-d7ac1743f725",
+  "title": "Paper, Handle, Notepad, Page Turn, Single",
+  "event": "her calendar shows 5",
+  "start": 0.0,
+  "len": 0.445
+ },
+ {
+  "name": "bass_thump_small_1",
+  "source": "epidemic:f3b81a91-02bf-4f8b-bd7f-449cc1eb4a55",
+  "title": "Musical, Percussion, Sub Drum Kick, One Shot 02",
+  "event": "bass under the 6",
+  "start": 0.0,
+  "len": 0.535
+ },
+ {
+  "name": "bass_thump_small_2",
+  "source": "epidemic:9b02ca07-69f7-4db2-a96b-19106c662db5",
+  "title": "Musical, Percussion, Sub Drum Kick, One Shot 01",
+  "event": "bass under the 5",
+  "start": 0.0,
+  "len": 0.4
+ },
+ {
+  "name": "bass_thump_small_3",
+  "source": "epidemic:249a7f77-82ff-4ab7-922f-634e6b06d90a",
+  "title": "Musical, Sample, Drum Kick 01",
+  "event": "bass under the 8",
+  "start": 0.0,
+  "len": 0.4
+ },
+ {
+  "name": "bass_thump_small_4",
+  "source": "epidemic:5d9d5ea5-9ba9-415c-9b91-76b545436483",
+  "title": "Musical, Sample, Drum Kick 04",
+  "event": "bass under the 7",
+  "start": 0.0,
+  "len": 0.716
+ },
+ {
+  "name": "bass_thump_small_5",
+  "source": "epidemic:874dd257-2908-45e2-b4c8-1fb78a27de2c",
+  "title": "Musical, Sample, Drum Kick 07",
+  "event": "bass under the four",
+  "start": 0.0,
+  "len": 0.67
+ },
+ {
+  "name": "finger_tap_paper",
+  "source": "epidemic:6053c087-be0a-4c98-93f0-50f797cee83d",
+  "title": "Paper, Impact, Paper Sheet, Thick, Hits With Hand 01",
+  "event": "she taps the 6",
+  "start": 1.56,
+  "len": 0.4
+ },
+ {
+  "name": "phone_vibrate_buzz",
+  "source": "epidemic:29ee2675-96c4-4139-a679-f11fb9a3a9d0",
+  "title": "Communications, Cellphone, Mobile Phone, Vibrate, Held In Hand 01",
+  "event": "the American's phone buzzes",
+  "start": 0.0,
+  "len": 0.625
+ },
+ {
+  "name": "footsteps_wood_two",
+  "source": "epidemic:6ff08216-76ba-4d42-a05c-09f69fe9a28c",
+  "title": "Footsteps, Human, Wood, Step Down On",
+  "event": "she turns to her wall calendar",
+  "start": 0.79,
+  "len": 0.353,
+  "pad": 0.047
+ },
+ {
+  "name": "gasp_woman_surprised",
+  "source": "epidemic:91eafea5-4043-45ea-a631-57b5c24bd13a",
+  "title": "Voices, Reaction, Female, Gasp 01",
+  "event": "she is surprised",
+  "start": 0.15,
+  "len": 0.63
+ },
+ {
+  "name": "record_scratch_short",
+  "source": "epidemic:663d9cdd-37fc-41cd-9a1a-3d6391eddaba",
+  "title": "Communications, Phonograph, Vinyl, Record Scratch 08",
+  "event": "Six months?",
+  "start": 0.0,
+  "len": 0.925
+ },
+ {
+  "name": "paper_rustle_check",
+  "source": "epidemic:3f495b4d-546f-4afb-b97a-2b9579c50c3f",
+  "title": "Paper, Handle, Several Sheets, Movements 02",
+  "event": "she checks the dates",
+  "start": 0.065,
+  "len": 1.51
+ },
+ {
+  "name": "pencil_tick_1",
+  "source": "epidemic:8973628b-5791-4098-8302-83bfd7133a26",
+  "title": "Objects, Writing, Pencil On Paper, Letter V",
+  "event": "one tick on the calendar",
+  "start": 0.455,
+  "len": 0.4
+ },
+ {
+  "name": "pencil_tick_2",
+  "source": "epidemic:36b4db51-5524-4975-963d-1292ab7b072a",
+  "title": "Crayon, Draw Straight Line On Paper 02",
+  "event": "second tick",
+  "start": 0.03,
+  "len": 0.535
+ },
+ {
+  "name": "cartoon_shrug_boing",
+  "source": "epidemic:86a42508-5c12-4d4c-8e40-3f2c1849279a",
+  "title": "Cartoon, Boing, Spring Jump",
+  "event": "both shrug",
+  "start": 0.0,
+  "len": 0.23,
+  "pad": 0.17
+ },
+ {
+  "name": "sigh_woman_relief",
+  "source": "epidemic:0f630370-0644-47da-adb2-f06b754a087c",
+  "title": "Voices, Female, Asian Game Character, E, Sigh",
+  "event": "Bon",
+  "start": 0.03,
+  "len": 1.075
+ },
+ {
+  "name": "two_women_laugh_short",
+  "source": "epidemic:a0bb79ba-782e-4864-b359-90c0de62a99d",
+  "title": "Voices, Laugh, Female, Happy Laugh",
+  "event": "both laugh it off",
+  "start": 0.065,
+  "len": 1.24
+ },
+ {
+  "name": "amb_tokyo_street_birds_2",
+  "source": "epidemic:70100d76-20b8-4184-9a7c-f16920c57114",
+  "title": "Ambience, Suburban, Calm Street At Noon, Wind, Birds",
+  "event": "Tokyo street ambience, birds, breeze",
+  "start": 19.0,
+  "len": 5.8
+ },
+ {
+  "name": "footsteps_street_woman",
+  "source": "epidemic:28d8d34b-6c2c-423d-a1d7-182d44a735dd",
+  "title": "Footsteps, Human, Asphalt, Female, Heels, Walk",
+  "event": "the Japanese woman walks under the cherry trees",
+  "start": 0.475,
+  "len": 3.2
+ },
+ {
+  "name": "mystery_sting_short",
+  "source": "epidemic:56418592-653a-4c42-b548-57a725ad25f7",
+  "title": "Musical, Sample, Cartoon Orchestra, Short Reaction, Curious, Falling Notes 01",
+  "event": "the gap becomes strange",
+  "start": 0.0,
+  "len": 1.445
+ },
+ {
+  "name": "page_snap_hand_1",
+  "source": "epidemic:59b09664-e6a6-41b7-8f1f-9a2c6baf9472",
+  "title": "Paper, Handle, Notepad, Pages, Flick Through 01",
+  "event": "hand calendar shows 8",
+  "start": 0.015,
+  "len": 0.635
+ },
+ {
+  "name": "page_snap_hand_2",
+  "source": "epidemic:4467ed5b-d542-4788-9131-0df1ba46d6e9",
+  "title": "Paper, Handle, Pad, Pages, Flick Through 03",
+  "event": "her hand calendar shows 7",
+  "start": 0.04,
+  "len": 0.905
+ },
+ {
+  "name": "amb_new_york_street_day",
+  "source": "epidemic:f649bd98-679b-4904-bb80-c5bd9c5a1b99",
+  "title": "Ambience, Traffic, City, Boulevard, Diffuse Traffic From Side Street 02 (3.0)",
+  "event": "New York avenue traffic ambience",
+  "start": 20.5,
+  "len": 2.7
+ },
+ {
+  "name": "taxi_horn_short",
+  "source": "epidemic:f71dd32d-1534-41c4-a2be-889593a309f6",
+  "title": "Vehicles, Horn, Kia Soul 2008, Horn Short, Outside",
+  "event": "a yellow taxi passes",
+  "start": 0.0,
+  "len": 0.435
+ },
+ {
+  "name": "amb_room_quiet_2",
+  "source": "epidemic:8c6eecb2-e750-4502-a188-d518525b0998",
+  "title": "Clocks, Tick, Next Room, Loop, Quiet, Dining Room",
+  "event": "living room ambience",
+  "start": 18.0,
+  "len": 8.6
+ },
+ {
+  "name": "footsteps_heavy_waddle",
+  "source": "epidemic:f4daeb8f-0008-4d25-858a-249d26c7d5c3",
+  "title": "Footsteps, Human, Slippers, Concrete, Slow, Creep, Close",
+  "event": "both waddle to their calendars",
+  "start": 0.225,
+  "len": 2.4
+ },
+ {
+  "name": "page_flip_big_1",
+  "source": "epidemic:4cc96f50-79bf-403b-ac67-384d1947a81e",
+  "title": "Page Turn 03",
+  "event": "upper calendar flips to 10",
+  "start": 0.005,
+  "len": 0.89
+ },
+ {
+  "name": "page_flip_big_2",
+  "source": "epidemic:a558c94c-05bd-43d3-8dab-d52c24aa0cac",
+  "title": "Page Turn 02",
+  "event": "lower calendar flips to 9",
+  "start": 0.045,
+  "len": 1.055
+ },
+ {
+  "name": "drum_low_hit_1",
+  "source": "epidemic:a5c6400c-ec7d-420d-af0a-30badf2c91fc",
+  "title": "Designed, Misc, Ambient Hits, Low Mid, Tom Like",
+  "event": "low drum on the 10",
+  "start": 0.0,
+  "len": 1.26
+ },
+ {
+  "name": "drum_low_hit_2",
+  "source": "epidemic:9c737362-ac9e-4dde-ac44-8fa0a65cfefc",
+  "title": "Musical, Percussion, Taikos, Hit, Multiple",
+  "event": "low drum on the 9",
+  "start": 0.0,
+  "len": 1.6
+ },
+ {
+  "name": "whoosh_soft_down_2",
+  "source": "epidemic:abbe24be-7099-4a34-8fbe-6b523f666d35",
+  "title": "Swooshes, Whoosh, Low, Short 01",
+  "event": "camera glides down to the lower room",
+  "start": 0.135,
+  "len": 0.775
+ },
+ {
+  "name": "tape_measure_zip",
+  "source": "epidemic:4def7362-9063-4d53-bade-d0f78d70e715",
+  "title": "Tape Measure, Pull Short Length Out 03",
+  "event": "both pull a tape of weeks",
+  "start": 0.0,
+  "len": 0.605
+ },
+ {
+  "name": "counting_ticks_fast",
+  "source": "epidemic:f7ab64e6-5b61-44c8-b943-c7577aaecf84",
+  "title": "Mechanical, Ratchet, Click, Fast, Short",
+  "event": "weeks counted",
+  "start": 0.19,
+  "len": 2.0
+ },
+ {
+  "name": "ding_double_bell",
+  "source": "epidemic:235cdcbd-b5f2-42b2-bd99-1c3a9827fc3b",
+  "title": "User Interface, Misc, Pings, Tings, Bell, Desk, Tings",
+  "event": "two cards: 36 and 36",
+  "start": 0.0,
+  "len": 0.72
+ },
+ {
+  "name": "card_slap_table",
+  "source": "epidemic:b03e9374-3bf3-4652-9750-1f39c740974b",
+  "title": "Playing Card, Single, Place Down On Table 03",
+  "event": "pile",
+  "start": 0.415,
+  "len": 0.39,
+  "pad": 0.01
+ },
+ {
+  "name": "hmm_woman_puzzled",
+  "source": "epidemic:c319fe44-dd40-46c5-9888-44e62af7bc78",
+  "title": "Voices, Reaction, Type 02, Female, Thinking, Pondering, Waiting",
+  "event": "the Japanese woman is puzzled",
+  "start": 1.355,
+  "len": 0.69
+ },
+ {
+  "name": "whoosh_soft_down_3",
+  "source": "epidemic:e1c4c3b0-fdd4-47c3-8339-8ddc787e8176",
+  "title": "Swooshes, Whoosh, Soft Hit, Short",
+  "event": "glide to the lower face",
+  "start": 0.16,
+  "len": 0.74
+ },
+ {
+  "name": "hmm_woman_puzzled_2",
+  "source": "epidemic:dfadd67b-40c4-4af7-9243-50c32a6e8bca",
+  "title": "Voices, Reaction, Type 03, Female, Short, Hmm, Understanding 01",
+  "event": "the American is puzzled",
+  "start": 0.99,
+  "len": 0.4
+ },
+ {
+  "name": "riser_question_short",
+  "source": "epidemic:f49e5a72-8c82-441c-86ae-a53a85c4dfc9",
+  "title": "Designed, Riser, Short, Fast, Build Up, Suspenseful",
+  "event": "riser into the explanation, peak where the music returns",
+  "start": 1.48,
+  "len": 1.34
+ },
+ {
+  "name": "amb_clinic_room_quiet",
+  "source": "epidemic:85f38cbe-e4a8-44ec-be5a-c86a39c7fd48",
+  "title": "Ambience, Room Tone, Quiet Hotel Room, Morning",
+  "event": "quiet clinic room, soft air, distant beeps",
+  "start": 61.0,
+  "len": 16.5
+ },
+ {
+  "name": "chalk_tap_board",
+  "source": "epidemic:748b9537-86fa-44c8-8dcf-f869f21d2139",
+  "title": "Chalk Stick, Single Stroke On Chalk Board 03",
+  "event": "the doctor taps the board",
+  "start": 0.0,
+  "len": 0.65
+ },
+ {
+  "name": "cartoon_head_shake",
+  "source": "epidemic:3a658be3-83b0-427c-81cd-322ae5d83f6f",
+  "title": "Cartoon, Warble, Fun, Wobble Effect",
+  "event": "he shakes his head",
+  "start": 0.0,
+  "len": 0.72
+ },
+ {
+  "name": "finger_wag_tick",
+  "source": "epidemic:cfb5fe79-0a59-48c2-8b04-61fb9c0ed1ea",
+  "title": "Cartoon, Impact, Wood Knock, Single",
+  "event": "he wags a finger: not one day",
+  "start": 0.0,
+  "len": 0.112,
+  "pad": 0.288
+ },
+ {
+  "name": "footsteps_clinic_two",
+  "source": "epidemic:35c4184a-36d8-4dae-bf35-2c4e80a20c32",
+  "title": "Footsteps, Human, On Wood, Dress Shoes, Full Stop, Slight Scuff, Variations",
+  "event": "he steps to the wall calendar",
+  "start": 1.115,
+  "len": 0.48
+ },
+ {
+  "name": "marker_squeak_cross",
+  "source": "epidemic:27ab1ab9-f045-4344-b06e-a0515914aa4a",
+  "title": "Marker Pen, Scribble On Empty Cardboard Box 02",
+  "event": "he crosses out the calendar month",
+  "start": 0.0,
+  "len": 1.075
+ },
+ {
+  "name": "cubes_click_row_1",
+  "source": "epidemic:c1627498-1da8-4eb4-a0e6-76a8f523a206",
+  "title": "Wood, Impact, Blocks, Hit, Rhythmic 02",
+  "event": "pink cubes snap in, rows of four",
+  "start": 0.04,
+  "len": 2.6
+ },
+ {
+  "name": "four_clicks_wood",
+  "source": "epidemic:8822307a-9553-44ef-954b-3f4dc61b33b9",
+  "title": "Wood, Impact, Wooden Blocks, Small, Place Down On Others",
+  "event": "a row of exactly four",
+  "start": 0.01,
+  "len": 0.39,
+  "pad": 0.01
+ },
+ {
+  "name": "cubes_cascade_many",
+  "source": "epidemic:09ffc53a-d1bb-4b07-a724-1aaa8d4f26c4",
+  "title": "Wood, Impact, Wooden, Rummaging, Shaking",
+  "event": "all cubes cascade into place",
+  "start": 0.07,
+  "len": 2.9
+ },
+ {
+  "name": "swell_reveal_hit",
+  "source": "epidemic:9111d4b6-f528-43a7-b830-d15f19544227",
+  "title": "User Interface, Motion, Motion, Game, Jingle, Positive, Event, Chord",
+  "event": "forty cubes in place",
+  "start": 0.025,
+  "len": 1.6
+ },
+ {
+  "name": "counting_blips_up_1",
+  "source": "epidemic:59a101ec-559e-4975-afae-7142b3c7fd72",
+  "title": "Musical, Percussion Tuned, Mallet Percussion, Xylophone, Glissando Up 01",
+  "event": "row numbers pop 1 to 10 on the pink side",
+  "start": 0.0,
+  "len": 2.329
+ },
+ {
+  "name": "bell_ding_bright_1",
+  "source": "epidemic:ae2ef60a-b88b-4f2b-838e-d59cee17d63d",
+  "title": "Small, Reception Desk Bell, Single Ring 05",
+  "event": "10 months",
+  "start": 0.01,
+  "len": 0.69
+ },
+ {
+  "name": "counting_blips_up_2",
+  "source": "epidemic:651387c1-4663-4938-ba5a-4eb79124e59d",
+  "title": "Musical, Percussion Tuned, Mallet Percussion, Xylophone, Glissando Long Up 01",
+  "event": "row numbers pop 1 to 9 on the blue side",
+  "start": 0.113,
+  "len": 2.3
+ },
+ {
+  "name": "bell_ding_bright_2",
+  "source": "epidemic:5dadc50a-fd9f-48d0-809a-7aeec055de92",
+  "title": "Small, Reception Desk Bell, Single Ring 03",
+  "event": "9 months",
+  "start": 0.0,
+  "len": 0.555
+ },
+ {
+  "name": "final_hit_boom_soft",
+  "source": "epidemic:4969f8ba-0853-49d3-8d5f-9787371deb54",
+  "title": "Designed, Boom, Impact, Thud, Deep, Heavy, Realistic, Distant",
+  "event": "final hit under the last word",
+  "start": 0.045,
+  "len": 1.6
+ }
+]

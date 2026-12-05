@@ -1,0 +1,14 @@
+{
+  "name": "sz-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Studio SZ : tableau de bord local pour lancer et suivre des Shorts faits avec le kit Segment Zero style.",
+  "type": "module",
+  "scripts": {
+    "start": "node bin/start.mjs",
+    "stop": "node bin/start.mjs --stop",
+    "direct": "node src/daemon.mjs",
+    "test": "node src/essai/test-file.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,4 @@
+Paint-over. Image 1 is a rough 3D preview still of an animated short; image 2 is the approved style target.
+Repaint image 1 in the exact style of image 2. Keep the same camera, the same composition and the same characters in the same places and poses (a man in glasses and a dark suit cracking an egg over a bowl of rice at a wooden counter, a red-haired traveller in a teal jacket next to him, an older lady with grey hair and glasses behind). Change only the quality: models, materials, light, depth, the room's dressing.
+Characters stay flat 2D cartoon puppets with a bold black ink outline, round white heads, flat costume bodies, thin black stick limbs. A small traditional Tokyo counter restaurant in warm low morning sun with soft sun stripes on the light wood, paper lanterns, shelves with bowls, steam above the rice.
+Remove the subtitle text. No text, no letters, no logos, no watermark. Vertical 9:16.

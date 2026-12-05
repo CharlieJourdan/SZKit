@@ -1,0 +1,25 @@
+{
+ "file": "music/tiny_trot.mp3",
+ "music_start": 88.931,
+ "sections": [
+  {
+   "from": 88.931,
+   "at": 0
+  },
+  {
+   "from": 140.193,
+   "at": 48.778
+  }
+ ],
+ "crossfade": 0.25,
+ "hole": {
+  "i0": 194,
+  "i1": 201,
+  "db": -18
+ },
+ "dips": [],
+ "music_db": -11.5,
+ "hook_boost_db": 2,
+ "hook_end_i": 9,
+ "duck_db": 2.5
+}

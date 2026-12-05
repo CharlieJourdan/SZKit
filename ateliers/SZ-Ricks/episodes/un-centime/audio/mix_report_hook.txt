@@ -1,0 +1,24 @@
+mix report: un-centime (hook) · 5.00 s · 11 cues
+integrated loudness: -14.04 LUFS (target -14 ± 0.5)
+true peak: -2.30 dBTP (≤ -2)
+music under voice: -13.4 LU (target -13 … -15; applied gain -15.8 dB)
+SFX layer in the first 5.5 s: -6.2 LU against the voice (target about -5 … -6)
+cues per second: 2.20 (≈ 1, warn under 0.8)
+voice: -16.6 LUFS, p99 peak -8.4 dBFS
+alignment: every hit and whoosh is placed by its peak on T(i) + dt (0 ms error by construction); beds start on T(i) + dt
+startle: every hit peak = voice p99 peak + db (db ≤ 0), beds are capped at the voice p99 peak
+
+cue sheet (time · name · kind · dB against the voice · event):
+    0.00  amb_kitchen_day        bed      -24  his kitchen, morning
+    0.20  coin_toss_1            hit       -8  he tosses the cent in his hand
+    1.08  bass_thump_1           hit       -8  bass under the flick
+    1.08  coin_flick_1           hit       -4  thumb flicks the cent
+    1.39  whoosh_coin_1          whoosh   -12  the cent flies to the window
+    2.36  paper_flutter_1        bed      -14  calendar leaves fly
+    3.23  whoosh_1               whoosh   -10  through the window to her flat
+    3.28  amb_livingroom         bed      -22  her living room
+    4.14  coin_land_glass        hit       -5  the cent lands on her phone
+    4.29  notif_ding_1           hit       -7  bank notification
+    4.64  gasp_woman             hit      -10  she is startled
+
+RESULT: PASS

@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+episodes/*/out/
+qc/
+episodes/*/audio/music/
+episodes/*/audio/sfx_raw/
+*.mp4

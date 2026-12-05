@@ -1,0 +1,20 @@
+{
+  "file": "audio/music/seeking_cat.mp3",
+  "track": "The Seeking Cat - Moss Harman (Epidemic 17a1818a-e7cd-3458-a66d-09a5fb8f2df7)",
+  "film_dur": 61.31,
+  "hook_end_word": 60,
+  "db": -15.3,
+  "duck_db": 2.5,
+  "xfade": 0.2,
+  "tail_fade": 0.25,
+  "sections": [
+    { "name": "A", "film_t0": 0.0,  "track_t0": 3.37,  "why": "downbeat 5.15 lands on T(8) crus = 1.78" },
+    { "name": "B", "film_t0": 45.6, "track_t0": 96.38, "why": "final hit 111.76 lands on the end of word 264 (60.98)" }
+  ],
+  "holes": [ { "t0": 44.35, "t1": 45.6 } ],
+  "env": [
+    { "t0": 0.0,   "t1": 5.5,   "db": 2.0,   "ramp": 0.3,  "why": "hook +2 dB" },
+    { "t0": 33.3,  "t1": 34.6,  "db": -10.0, "ramp": 0.2,  "why": "dip: Et tu comprends plus rien" },
+    { "t0": 44.35, "t1": 45.6,  "db": -18.0, "ramp": 0.12, "why": "twist hole before the explanation" }
+  ]
+}

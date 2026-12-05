@@ -1,0 +1,658 @@
+[
+ {
+  "i": 9,
+  "dt": -0.1,
+  "sfx": "whoosh_paper_transition_1",
+  "db": -12,
+  "kind": "whoosh",
+  "event": "flash through the 10 into the wall calendar (place change)"
+ },
+ {
+  "i": 9,
+  "dt": 0.0,
+  "sfx": "amb_room_quiet_day",
+  "db": -20,
+  "kind": "bed",
+  "event": "quiet living room ambience, clock, faint birds",
+  "dur": 18.6,
+  "fade": 0.5
+ },
+ {
+  "i": 12,
+  "dt": 0.0,
+  "sfx": "phone_ring_short",
+  "db": -10,
+  "kind": "hit",
+  "event": "both women pick up their phones"
+ },
+ {
+  "i": 15,
+  "dt": 0.0,
+  "sfx": "phone_pickup_click",
+  "db": -13,
+  "kind": "hit",
+  "event": "phone picked up"
+ },
+ {
+  "i": 19,
+  "dt": 0.0,
+  "sfx": "two_women_hello_cheer",
+  "db": -11,
+  "kind": "hit",
+  "event": "both wave at each other"
+ },
+ {
+  "i": 25,
+  "dt": 0.0,
+  "sfx": "wind_chime_small",
+  "db": -11,
+  "kind": "hit",
+  "event": "Tokyo window: wind chime, tower outside"
+ },
+ {
+  "i": 27,
+  "dt": -0.1,
+  "sfx": "whoosh_soft_down",
+  "db": -15,
+  "kind": "whoosh",
+  "event": "camera glides down through the floor"
+ },
+ {
+  "i": 29,
+  "dt": 0.0,
+  "sfx": "venetian_blind_open",
+  "db": -9,
+  "kind": "hit",
+  "event": "the American opens her blind"
+ },
+ {
+  "i": 30,
+  "dt": 0.0,
+  "sfx": "city_siren_distant_night",
+  "db": -15,
+  "kind": "bed",
+  "event": "distant New York night traffic and siren",
+  "dur": 1.6,
+  "fade": 0.3
+ },
+ {
+  "i": 35,
+  "dt": 0.0,
+  "sfx": "camera_shutter_click",
+  "db": -12.5,
+  "kind": "hit",
+  "event": "ultrasound photos lifted"
+ },
+ {
+  "i": 35,
+  "dt": 0.25,
+  "sfx": "paper_photo_flick",
+  "db": -15,
+  "kind": "hit",
+  "event": "second photo"
+ },
+ {
+  "i": 40,
+  "dt": 0.0,
+  "sfx": "shop_door_bell",
+  "db": -11,
+  "kind": "hit",
+  "event": "the doctor waves from his doorway"
+ },
+ {
+  "i": 44,
+  "dt": 0.0,
+  "sfx": "ping_notification_double",
+  "db": -11,
+  "kind": "hit",
+  "event": "both due-date tags light up"
+ },
+ {
+  "i": 47,
+  "dt": 0.0,
+  "sfx": "cloth_rustle_jump",
+  "db": -17,
+  "kind": "hit",
+  "event": "they get ready to jump"
+ },
+ {
+  "i": 52,
+  "dt": 0.0,
+  "sfx": "cheer_two_women_yay",
+  "db": -11,
+  "kind": "hit",
+  "event": "both jump for joy"
+ },
+ {
+  "i": 52,
+  "dt": 0.1,
+  "sfx": "sparkle_magic_short",
+  "db": -14,
+  "kind": "hit",
+  "event": "sparkle"
+ },
+ {
+  "i": 55,
+  "dt": 0.0,
+  "sfx": "pages_flutter_many",
+  "db": -11,
+  "kind": "bed",
+  "event": "calendar pages fly off, time passes",
+  "dur": 1.8,
+  "fade": 0.2
+ },
+ {
+  "i": 60,
+  "dt": 0.0,
+  "sfx": "clock_ticking_fast",
+  "db": -16,
+  "kind": "bed",
+  "event": "time passing",
+  "dur": 1.2,
+  "fade": 0.2
+ },
+ {
+  "i": 64,
+  "dt": 0.0,
+  "sfx": "low_hum_strange",
+  "db": -13,
+  "kind": "hit",
+  "event": "lamp flickers: something strange"
+ },
+ {
+  "i": 66,
+  "dt": 0.0,
+  "sfx": "footsteps_tatami_soft",
+  "db": -17,
+  "kind": "bed",
+  "event": "the Japanese woman walks to her calendar",
+  "dur": 1.2,
+  "fade": 0.2
+ },
+ {
+  "i": 73,
+  "dt": -0.12,
+  "sfx": "page_flip_single_1",
+  "db": -11.5,
+  "kind": "hit",
+  "event": "wall calendar flips to 6"
+ },
+ {
+  "i": 73,
+  "dt": 0.0,
+  "sfx": "bass_thump_small_1",
+  "db": -13,
+  "kind": "hit",
+  "event": "bass under the 6"
+ },
+ {
+  "i": 74,
+  "dt": 0.1,
+  "sfx": "finger_tap_paper",
+  "db": -13,
+  "kind": "hit",
+  "event": "she taps the 6"
+ },
+ {
+  "i": 76,
+  "dt": 0.0,
+  "sfx": "phone_vibrate_buzz",
+  "db": -12,
+  "kind": "hit",
+  "event": "the American's phone buzzes"
+ },
+ {
+  "i": 78,
+  "dt": 0.0,
+  "sfx": "footsteps_wood_two",
+  "db": -16,
+  "kind": "hit",
+  "event": "she turns to her wall calendar"
+ },
+ {
+  "i": 84,
+  "dt": 0.0,
+  "sfx": "gasp_woman_surprised",
+  "db": -11,
+  "kind": "hit",
+  "event": "she is surprised"
+ },
+ {
+  "i": 86,
+  "dt": 0.0,
+  "sfx": "record_scratch_short",
+  "db": -11,
+  "kind": "hit",
+  "event": "Six months?"
+ },
+ {
+  "i": 92,
+  "dt": -0.12,
+  "sfx": "page_flip_single_2",
+  "db": -12.5,
+  "kind": "hit",
+  "event": "her calendar shows 5"
+ },
+ {
+  "i": 92,
+  "dt": 0.0,
+  "sfx": "bass_thump_small_2",
+  "db": -13,
+  "kind": "hit",
+  "event": "bass under the 5"
+ },
+ {
+  "i": 94,
+  "dt": 0.0,
+  "sfx": "paper_rustle_check",
+  "db": -15,
+  "kind": "hit",
+  "event": "she checks the dates"
+ },
+ {
+  "i": 98,
+  "dt": 0.0,
+  "sfx": "pencil_tick_1",
+  "db": -11,
+  "kind": "hit",
+  "event": "one tick on the calendar"
+ },
+ {
+  "i": 100,
+  "dt": 0.0,
+  "sfx": "pencil_tick_2",
+  "db": -11,
+  "kind": "hit",
+  "event": "second tick"
+ },
+ {
+  "i": 107,
+  "dt": 0.0,
+  "sfx": "cartoon_shrug_boing",
+  "db": -13,
+  "kind": "hit",
+  "event": "both shrug"
+ },
+ {
+  "i": 108,
+  "dt": 0.0,
+  "sfx": "sigh_woman_relief",
+  "db": -15,
+  "kind": "hit",
+  "event": "Bon"
+ },
+ {
+  "i": 116,
+  "dt": 0.0,
+  "sfx": "two_women_laugh_short",
+  "db": -12,
+  "kind": "hit",
+  "event": "both laugh it off"
+ },
+ {
+  "i": 117,
+  "dt": -0.1,
+  "sfx": "whoosh_paper_transition_2",
+  "db": -14,
+  "kind": "whoosh",
+  "event": "flash into the calendar, out in the Tokyo street"
+ },
+ {
+  "i": 117,
+  "dt": 0.0,
+  "sfx": "amb_tokyo_street_birds_2",
+  "db": -21,
+  "kind": "bed",
+  "event": "Tokyo street ambience, birds, breeze",
+  "dur": 4.8,
+  "fade": 0.4
+ },
+ {
+  "i": 119,
+  "dt": 0.0,
+  "sfx": "footsteps_street_woman",
+  "db": -15,
+  "kind": "bed",
+  "event": "the Japanese woman walks under the cherry trees",
+  "dur": 2.2,
+  "fade": 0.2
+ },
+ {
+  "i": 126,
+  "dt": 0.0,
+  "sfx": "mystery_sting_short",
+  "db": -13,
+  "kind": "hit",
+  "event": "the gap becomes strange"
+ },
+ {
+  "i": 133,
+  "dt": -0.1,
+  "sfx": "page_snap_hand_1",
+  "db": -9,
+  "kind": "hit",
+  "event": "hand calendar shows 8"
+ },
+ {
+  "i": 133,
+  "dt": 0.0,
+  "sfx": "bass_thump_small_3",
+  "db": -13,
+  "kind": "hit",
+  "event": "bass under the 8"
+ },
+ {
+  "i": 135,
+  "dt": -0.1,
+  "sfx": "whoosh_paper_transition_3",
+  "db": -14,
+  "kind": "whoosh",
+  "event": "flash through the 8 to New York"
+ },
+ {
+  "i": 135,
+  "dt": 0.0,
+  "sfx": "amb_new_york_street_day",
+  "db": -19,
+  "kind": "bed",
+  "event": "New York avenue traffic ambience",
+  "dur": 1.7,
+  "fade": 0.3
+ },
+ {
+  "i": 137,
+  "dt": 0.0,
+  "sfx": "taxi_horn_short",
+  "db": -13,
+  "kind": "hit",
+  "event": "a yellow taxi passes"
+ },
+ {
+  "i": 140,
+  "dt": -0.1,
+  "sfx": "page_snap_hand_2",
+  "db": -10.5,
+  "kind": "hit",
+  "event": "her hand calendar shows 7"
+ },
+ {
+  "i": 140,
+  "dt": 0.0,
+  "sfx": "bass_thump_small_4",
+  "db": -13,
+  "kind": "hit",
+  "event": "bass under the 7"
+ },
+ {
+  "i": 141,
+  "dt": -0.1,
+  "sfx": "whoosh_paper_transition_4",
+  "db": -14,
+  "kind": "whoosh",
+  "event": "flash back into the house"
+ },
+ {
+  "i": 141,
+  "dt": 0.0,
+  "sfx": "amb_room_quiet_2",
+  "db": -22,
+  "kind": "bed",
+  "event": "living room ambience",
+  "dur": 7.6,
+  "fade": 0.5
+ },
+ {
+  "i": 144,
+  "dt": 0.0,
+  "sfx": "footsteps_heavy_waddle",
+  "db": -15,
+  "kind": "bed",
+  "event": "both waddle to their calendars",
+  "dur": 1.4,
+  "fade": 0.2
+ },
+ {
+  "i": 155,
+  "dt": -0.12,
+  "sfx": "page_flip_big_1",
+  "db": -8,
+  "kind": "hit",
+  "event": "upper calendar flips to 10"
+ },
+ {
+  "i": 155,
+  "dt": 0.0,
+  "sfx": "drum_low_hit_1",
+  "db": -11,
+  "kind": "hit",
+  "event": "low drum on the 10"
+ },
+ {
+  "i": 160,
+  "dt": 0.0,
+  "sfx": "whoosh_soft_down_2",
+  "db": -18,
+  "kind": "whoosh",
+  "event": "camera glides down to the lower room"
+ },
+ {
+  "i": 166,
+  "dt": -0.12,
+  "sfx": "page_flip_big_2",
+  "db": -8,
+  "kind": "hit",
+  "event": "lower calendar flips to 9"
+ },
+ {
+  "i": 166,
+  "dt": 0.0,
+  "sfx": "drum_low_hit_2",
+  "db": -11,
+  "kind": "hit",
+  "event": "low drum on the 9"
+ },
+ {
+  "i": 172,
+  "dt": 0.0,
+  "sfx": "tape_measure_zip",
+  "db": -11,
+  "kind": "hit",
+  "event": "both pull a tape of weeks"
+ },
+ {
+  "i": 175,
+  "dt": 0.0,
+  "sfx": "counting_ticks_fast",
+  "db": -15,
+  "kind": "bed",
+  "event": "weeks counted",
+  "dur": 1.0,
+  "fade": 0.1
+ },
+ {
+  "i": 179,
+  "dt": 0.0,
+  "sfx": "ding_double_bell",
+  "db": -9,
+  "kind": "hit",
+  "event": "two cards: 36 and 36"
+ },
+ {
+  "i": 181,
+  "dt": 0.0,
+  "sfx": "card_slap_table",
+  "db": -15.5,
+  "kind": "hit",
+  "event": "pile"
+ },
+ {
+  "i": 183,
+  "dt": 0.0,
+  "sfx": "hmm_woman_puzzled",
+  "db": -13,
+  "kind": "hit",
+  "event": "the Japanese woman is puzzled"
+ },
+ {
+  "i": 188,
+  "dt": 0.0,
+  "sfx": "whoosh_soft_down_3",
+  "db": -18,
+  "kind": "whoosh",
+  "event": "glide to the lower face"
+ },
+ {
+  "i": 192,
+  "dt": 0.0,
+  "sfx": "hmm_woman_puzzled_2",
+  "db": -14,
+  "kind": "hit",
+  "event": "the American is puzzled"
+ },
+ {
+  "i": 198,
+  "dt": 0.0,
+  "sfx": "riser_question_short",
+  "db": -11,
+  "kind": "whoosh",
+  "event": "riser into the explanation, peak where the music returns"
+ },
+ {
+  "i": 201,
+  "dt": -0.12,
+  "sfx": "whoosh_paper_transition_5",
+  "db": -13,
+  "kind": "whoosh",
+  "event": "flash through the 36 card to the doctor's board"
+ },
+ {
+  "i": 201,
+  "dt": 0.0,
+  "sfx": "amb_clinic_room_quiet",
+  "db": -23,
+  "kind": "bed",
+  "event": "quiet clinic room, soft air, distant beeps",
+  "dur": 15.5,
+  "fade": 0.5
+ },
+ {
+  "i": 203,
+  "dt": 0.0,
+  "sfx": "chalk_tap_board",
+  "db": -12,
+  "kind": "hit",
+  "event": "the doctor taps the board"
+ },
+ {
+  "i": 208,
+  "dt": 0.0,
+  "sfx": "cartoon_head_shake",
+  "db": -15,
+  "kind": "hit",
+  "event": "he shakes his head"
+ },
+ {
+  "i": 213,
+  "dt": 0.0,
+  "sfx": "finger_wag_tick",
+  "db": -14,
+  "kind": "hit",
+  "event": "he wags a finger: not one day"
+ },
+ {
+  "i": 225,
+  "dt": 0.0,
+  "sfx": "marker_squeak_cross",
+  "db": -9,
+  "kind": "hit",
+  "event": "he crosses out the calendar month"
+ },
+ {
+  "i": 228,
+  "dt": 0.0,
+  "sfx": "cubes_click_row_1",
+  "db": -12.5,
+  "kind": "bed",
+  "event": "pink cubes snap in, rows of four",
+  "dur": 1.6,
+  "fade": 0.05
+ },
+ {
+  "i": 234,
+  "dt": 0.0,
+  "sfx": "four_clicks_wood",
+  "db": -9,
+  "kind": "hit",
+  "event": "a row of exactly four"
+ },
+ {
+  "i": 234,
+  "dt": 0.0,
+  "sfx": "bass_thump_small_5",
+  "db": -13,
+  "kind": "hit",
+  "event": "bass under the four"
+ },
+ {
+  "i": 237,
+  "dt": 0.0,
+  "sfx": "cubes_cascade_many",
+  "db": -11.5,
+  "kind": "bed",
+  "event": "all cubes cascade into place",
+  "dur": 1.9,
+  "fade": 0.1
+ },
+ {
+  "i": 242,
+  "dt": 0.0,
+  "sfx": "swell_reveal_hit",
+  "db": -10,
+  "kind": "hit",
+  "event": "forty cubes in place"
+ },
+ {
+  "i": 245,
+  "dt": 0.0,
+  "sfx": "counting_blips_up_1",
+  "db": -12,
+  "kind": "bed",
+  "event": "row numbers pop 1 to 10 on the pink side",
+  "dur": 1.4,
+  "fade": 0.05
+ },
+ {
+  "i": 250,
+  "dt": 0.0,
+  "sfx": "bell_ding_bright_1",
+  "db": -8,
+  "kind": "hit",
+  "event": "10 months"
+ },
+ {
+  "i": 253,
+  "dt": 0.0,
+  "sfx": "counting_blips_up_2",
+  "db": -13,
+  "kind": "bed",
+  "event": "row numbers pop 1 to 9 on the blue side",
+  "dur": 1.3,
+  "fade": 0.05
+ },
+ {
+  "i": 258,
+  "dt": 0.0,
+  "sfx": "bell_ding_bright_2",
+  "db": -8,
+  "kind": "hit",
+  "event": "9 months"
+ },
+ {
+  "i": 261,
+  "dt": 0.0,
+  "sfx": "final_hit_boom_soft",
+  "db": -10,
+  "kind": "hit",
+  "event": "final hit under the last word"
+ }
+]
